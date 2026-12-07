@@ -1,0 +1,22 @@
+# Local environments and generated evidence
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+output/
+.DS_Store
+Thumbs.db
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+.idea/
+.vscode/
+
+# Local review backups are not release artifacts
+audits/.local/
