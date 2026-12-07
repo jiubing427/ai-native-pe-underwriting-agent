@@ -1,0 +1,36 @@
+{
+  "scope": "Annual public candidate only; no source case artifacts",
+  "functions": [
+    {
+      "function": "general_lbo_preflight",
+      "source_function_sha256": "1d3255c8d7fe598acde6f9c5e66389efee3800dd677dff33661d43fc7ec05878",
+      "export_function_sha256": "1d3255c8d7fe598acde6f9c5e66389efee3800dd677dff33661d43fc7ec05878",
+      "transformation": "Verbatim function text; standard-library date import supplied at module scope"
+    },
+    {
+      "function": "calculate_general_lbo",
+      "source_function_sha256": "4e6aa9b92d41cf63cd4f7da4c0fd059e6c422318ee9c56039b500a04510f404c",
+      "export_function_sha256": "4e6aa9b92d41cf63cd4f7da4c0fd059e6c422318ee9c56039b500a04510f404c",
+      "transformation": "Verbatim function text; no formula or literal changes"
+    },
+    {
+      "function": "verify_general_lbo",
+      "source_function_sha256": "3a54cf6904667c8330f2ecaac7db7eb2b5cb029ad957f207b97c69e8742644aa",
+      "export_function_sha256": "bd83917351fb1d33c6e3defe30d455b27bd0459c3475e815592544289971b5e6",
+      "transformation": "Only preflight import rebased to public package"
+    }
+  ],
+  "runner_transformations": [
+    "Extract only run_general_lbo and three generic serialization/backup helpers",
+    "Rebase imports and implementation hashes to public package",
+    "Require inputs inside export and constrain outputs to output/generalized-lbo",
+    "Record relative input/backup provenance and redact project root in exception text",
+    "Add public-only CLI; legacy version dispatch and all case workflow constants omitted",
+    "Retain financial publication-gate Boolean expressions unchanged"
+  ],
+  "instruction_transformations": [
+    "AGENTS.md copied without content changes except final newline normalization",
+    "Public-only router and concise operating-model skill adapted to actual export capabilities; private routes omitted"
+  ],
+  "excluded": "All private case data, historical outputs, third-party sources, prior reports, personal paths, credentials and Git metadata"
+}

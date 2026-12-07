@@ -1,0 +1,90 @@
+{
+  "analysis_type": "general-lbo-v1",
+  "model_version": 3,
+  "holding_periods": 3,
+  "currency": "USD",
+  "units": "millions",
+  "authority": "Fictional public teaching example; not a financing commitment",
+  "assumptions": [
+    "Invented teaching inputs; no company or transaction data",
+    "Annual beginning-debt interest and period-end repayment",
+    "Concurrent terminal debt settlement is hypothetical",
+    "No interim sponsor distributions or new contributions"
+  ],
+  "operating_context": "FICTIONAL_TEACHING_EXAMPLE",
+  "ebitda_definition": "Supplied annual earnings before depreciation, cash interest and tax",
+  "time_basis": "SYNTHETIC_ANNUAL",
+  "dates": null,
+  "transaction": {
+    "entry_ev": "80",
+    "existing_debt": "8",
+    "existing_cash": "2",
+    "entry_fees": "4",
+    "opening_cash": "4",
+    "minimum_cash": "4",
+    "other_equity": "0",
+    "sponsor_exit_ownership": "1"
+  },
+  "opening_nwc": "6",
+  "annual": [
+    {
+      "ebitda": "18",
+      "da": "2",
+      "cash_adjustments": "0",
+      "capex": "3",
+      "ending_nwc": "6",
+      "cash_tax": "2",
+      "tax_rate": null
+    },
+    {
+      "ebitda": "18",
+      "da": "2",
+      "cash_adjustments": "0",
+      "capex": "3",
+      "ending_nwc": "6",
+      "cash_tax": "2",
+      "tax_rate": null
+    },
+    {
+      "ebitda": "18",
+      "da": "2",
+      "cash_adjustments": "0",
+      "capex": "3",
+      "ending_nwc": "6",
+      "cash_tax": "2",
+      "tax_rate": null
+    }
+  ],
+  "tax_method": "PROVIDED",
+  "tranches": [
+    {
+      "id": "term",
+      "kind": "TERM",
+      "initial_balance": "48",
+      "limit": "48",
+      "rates": [
+        "0.10",
+        "0.10",
+        "0.10"
+      ],
+      "amortization_rate": "0.05",
+      "priority": 1,
+      "maturity_period": 3
+    }
+  ],
+  "sweep_fraction": "1",
+  "covenant_policy": "NOT_MODELED",
+  "covenants": [],
+  "exit": {
+    "multiple": "5",
+    "costs": "2"
+  },
+  "terminal_settlement": {
+    "convention": "SETTLEMENT_AT_EXIT_CLOSING",
+    "timing_status": "APPROVED_HYPOTHETICAL",
+    "authority": "Public fictional demonstration only; legal timing unverified",
+    "eligible_tranche_ids": [
+      "term"
+    ]
+  }
+}

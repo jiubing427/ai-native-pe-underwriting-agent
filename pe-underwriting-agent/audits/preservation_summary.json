@@ -1,0 +1,14 @@
+{
+  "status": "PASS",
+  "existing_noncache_files_checked": 31114,
+  "modified_or_missing": 0,
+  "original_project_and_frozen_evidence_unchanged": true,
+  "excluded_infrastructure": [
+    "virtual environments",
+    "dependency directories",
+    "Git metadata",
+    "bytecode caches"
+  ],
+  "case_source_contents_inspected": false,
+  "comparison_method": "Read-only byte hashes, no financial reruns"
+}

@@ -1,0 +1,195 @@
+{
+  "status": "READY_FOR_HUMAN_REVIEW",
+  "utc": "2026-12-01T17:00:16.667678+00:00",
+  "scope": "Public documentation and audit records only",
+  "runtime": "3.14.7",
+  "platform": "win32",
+  "runs": [
+    {
+      "name": "public_acceptance",
+      "command": "python -B -m unittest discover -s tests -v",
+      "exit_code": 0,
+      "stdout": "PASS: validated publication=True\nBLOCKED: validated publication=False\nPASS: validated publication=True\nFAIL: validated publication=False\n",
+      "stderr": "test_before_exit_can_pass (test_public.PublicAcceptance.test_before_exit_can_pass) ... ok\ntest_controlled_publication_and_stale_removal (test_public.PublicAcceptance.test_controlled_publication_and_stale_removal) ... ok\ntest_corruption (test_public.PublicAcceptance.test_corruption) ... ok\ntest_independent_examples (test_public.PublicAcceptance.test_independent_examples) ... ok\ntest_invalid_input (test_public.PublicAcceptance.test_invalid_input) ... ok\ntest_multiple_tranches (test_public.PublicAcceptance.test_multiple_tranches) ... ok\ntest_negative_states (test_public.PublicAcceptance.test_negative_states) ... ok\ntest_reject_external_paths (test_public.PublicAcceptance.test_reject_external_paths) ... ok\ntest_runner_rejects_inconsistent_components (test_public.PublicAcceptance.test_runner_rejects_inconsistent_components) ... ok\n\n----------------------------------------------------------------------\nRan 9 tests in 0.118s\n\nOK\n"
+    },
+    {
+      "name": "three_year",
+      "command": "python -B -m pe_lbo --inputs examples/three_year.json --output-dir output/generalized-lbo/presentation-three_year",
+      "exit_code": 0,
+      "stdout": "PASS: validated publication=True\n",
+      "stderr": ""
+    },
+    {
+      "name": "five_year",
+      "command": "python -B -m pe_lbo --inputs examples/five_year.json --output-dir output/generalized-lbo/presentation-five_year",
+      "exit_code": 0,
+      "stdout": "PASS: validated publication=True\n",
+      "stderr": ""
+    }
+  ],
+  "demo_results": [
+    {
+      "example": "three_year",
+      "status": "PASS",
+      "check_count": 159,
+      "funding_status": "FUNDED",
+      "publication_eligible": true,
+      "investment_approval": false,
+      "returns": {
+        "exit_ev": "90",
+        "exit_equity": "71.142000",
+        "sponsor_proceeds": "71.142000",
+        "moic": "1.778550",
+        "irr": "0.21158910577683043132533015186524551354426111257698014381841",
+        "holding_years": "3"
+      },
+      "report_sha256": "f32ac60972199587580f1b54fbdb81dacedd8a349a82f14d9ec48f0427628b80"
+    },
+    {
+      "example": "five_year",
+      "status": "PASS",
+      "check_count": 225,
+      "funding_status": "FUNDED",
+      "publication_eligible": true,
+      "investment_approval": false,
+      "returns": {
+        "exit_ev": "70",
+        "exit_equity": "49.6414200000",
+        "sponsor_proceeds": "49.6414200000",
+        "moic": "1.2410355000",
+        "irr": "0.04413544992814221693540427818697071595747156419726616391857",
+        "holding_years": "5"
+      },
+      "report_sha256": "c7d15706d0d4796026eb069a1edac54749eca78d07c93191b8806ec4e094a708"
+    }
+  ],
+  "test_methods": 9,
+  "protected_files_unchanged": [
+    ".claude/skills/operating-model/SKILL.md",
+    ".gitignore",
+    "AGENTS.md",
+    "Extraction_Manifest.json",
+    "Public_Architecture.md",
+    "RIGHTS_REVIEW.md",
+    "ROUTER.md",
+    "examples/five_year.json",
+    "examples/three_year.json",
+    "pe_lbo/__init__.py",
+    "pe_lbo/__main__.py",
+    "pe_lbo/core.py",
+    "pe_lbo/runner.py",
+    "pe_lbo/verification.py",
+    "requirements.txt",
+    "tests/Independent_Derivation.md",
+    "tests/__init__.py",
+    "tests/build_evidence.json",
+    "tests/expectation_freeze.json",
+    "tests/expected_results.json",
+    "tests/parity_evidence.json",
+    "tests/test_public.py"
+  ],
+  "private_production_files_hash_unchanged": true,
+  "original_public_files_modified": [
+    "Dependencies.md",
+    "Numerical_Parity_Report.md",
+    "Public_Release_Checklist.md",
+    "README.md",
+    "Reproduction_Test_Report.md",
+    "Sanitization_Audit.md"
+  ],
+  "content_files_reviewed": [
+    ".gitignore",
+    "AGENTS.md",
+    "Dependencies.md",
+    "Extraction_Manifest.json",
+    "Numerical_Parity_Report.md",
+    "Public_Architecture.md",
+    "Public_Release_Checklist.md",
+    "README.md",
+    "Reproduction_Test_Report.md",
+    "requirements.txt",
+    "RIGHTS_REVIEW.md",
+    "ROUTER.md",
+    "Sanitization_Audit.md",
+    "audits/content_review.json",
+    "audits/export_manifest.json",
+    "audits/five_year_validation.json",
+    "audits/preservation_summary.json",
+    "audits/reproduction_evidence.json",
+    "audits/three_year_validation.json",
+    "examples/five_year.json",
+    "examples/three_year.json",
+    "pe_lbo/core.py",
+    "pe_lbo/runner.py",
+    "pe_lbo/verification.py",
+    "pe_lbo/__init__.py",
+    "pe_lbo/__main__.py",
+    "tests/build_evidence.json",
+    "tests/expectation_freeze.json",
+    "tests/expected_results.json",
+    "tests/Independent_Derivation.md",
+    "tests/parity_evidence.json",
+    "tests/test_public.py",
+    "tests/__init__.py",
+    ".claude/skills/operating-model/SKILL.md"
+  ],
+  "relative_links_checked": [
+    {
+      "document": "README.md",
+      "target": "RIGHTS_REVIEW.md",
+      "exists": true
+    },
+    {
+      "document": "README.md",
+      "target": "Dependencies.md",
+      "exists": true
+    },
+    {
+      "document": "README.md",
+      "target": "tests/Independent_Derivation.md",
+      "exists": true
+    },
+    {
+      "document": "README.md",
+      "target": "tests/expected_results.json",
+      "exists": true
+    },
+    {
+      "document": "README.md",
+      "target": "Public_Architecture.md",
+      "exists": true
+    },
+    {
+      "document": "README.md",
+      "target": "Numerical_Parity_Report.md",
+      "exists": true
+    },
+    {
+      "document": "README.md",
+      "target": "Reproduction_Test_Report.md",
+      "exists": true
+    },
+    {
+      "document": "README.md",
+      "target": "Sanitization_Audit.md",
+      "exists": true
+    },
+    {
+      "document": "README.md",
+      "target": "Public_Release_Checklist.md",
+      "exists": true
+    }
+  ],
+  "markdown_fences": "PASS",
+  "independent_review": {
+    "source": "Explicit owner report in current presentation-polish instruction",
+    "platform": "Linux",
+    "python": "3.13.5",
+    "suite": "PASS_REPORTED",
+    "both_demos": "PASS_REPORTED",
+    "raw_logs_inspected": false
+  },
+  "original_evidence_retained": true,
+  "ownership_and_license": "PENDING",
+  "publication_authorized": false
+}

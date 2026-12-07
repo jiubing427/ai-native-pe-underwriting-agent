@@ -1,0 +1,2680 @@
+{
+  "status": "PASS",
+  "calculation_status": "PASS",
+  "funding_status": "FUNDED",
+  "publication_eligible": true,
+  "fully_supported_underwriting": false,
+  "investment_approval": false,
+  "checks": [
+    {
+      "check": "model_present",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "identity",
+      "status": "PASS",
+      "detail": {
+        "actual": "general-lbo-v1",
+        "expected": "general-lbo-v1"
+      }
+    },
+    {
+      "check": "version",
+      "status": "PASS",
+      "detail": {
+        "actual": 3,
+        "expected": 3
+      }
+    },
+    {
+      "check": "input_inventory",
+      "status": "PASS",
+      "detail": {
+        "actual": {
+          "transaction.entry_ev": {
+            "state": "VALUE",
+            "value": "80"
+          },
+          "transaction.existing_debt": {
+            "state": "VALUE",
+            "value": "8"
+          },
+          "transaction.existing_cash": {
+            "state": "VALUE",
+            "value": "2"
+          },
+          "transaction.entry_fees": {
+            "state": "VALUE",
+            "value": "4"
+          },
+          "transaction.opening_cash": {
+            "state": "VALUE",
+            "value": "4"
+          },
+          "transaction.minimum_cash": {
+            "state": "VALUE",
+            "value": "4"
+          },
+          "transaction.other_equity": {
+            "state": "VALUE",
+            "value": "0"
+          },
+          "transaction.sponsor_exit_ownership": {
+            "state": "VALUE",
+            "value": "1"
+          },
+          "opening_nwc": {
+            "state": "VALUE",
+            "value": "6"
+          },
+          "sweep_fraction": {
+            "state": "VALUE",
+            "value": "1"
+          },
+          "annual.1.cash_tax": {
+            "state": "VALUE",
+            "value": "2"
+          },
+          "annual.1.tax_rate": {
+            "state": "NULL",
+            "value": null
+          },
+          "annual.1.da": {
+            "state": "VALUE",
+            "value": "2"
+          },
+          "annual.1.ebitda": {
+            "state": "VALUE",
+            "value": "14"
+          },
+          "annual.1.ending_nwc": {
+            "state": "VALUE",
+            "value": "6"
+          },
+          "annual.1.capex": {
+            "state": "VALUE",
+            "value": "3"
+          },
+          "annual.1.cash_adjustments": {
+            "state": "VALUE",
+            "value": "0"
+          },
+          "annual.2.cash_tax": {
+            "state": "VALUE",
+            "value": "2"
+          },
+          "annual.2.tax_rate": {
+            "state": "NULL",
+            "value": null
+          },
+          "annual.2.da": {
+            "state": "VALUE",
+            "value": "2"
+          },
+          "annual.2.ebitda": {
+            "state": "VALUE",
+            "value": "14"
+          },
+          "annual.2.ending_nwc": {
+            "state": "VALUE",
+            "value": "6"
+          },
+          "annual.2.capex": {
+            "state": "VALUE",
+            "value": "3"
+          },
+          "annual.2.cash_adjustments": {
+            "state": "VALUE",
+            "value": "0"
+          },
+          "annual.3.cash_tax": {
+            "state": "VALUE",
+            "value": "2"
+          },
+          "annual.3.tax_rate": {
+            "state": "NULL",
+            "value": null
+          },
+          "annual.3.da": {
+            "state": "VALUE",
+            "value": "2"
+          },
+          "annual.3.ebitda": {
+            "state": "VALUE",
+            "value": "14"
+          },
+          "annual.3.ending_nwc": {
+            "state": "VALUE",
+            "value": "6"
+          },
+          "annual.3.capex": {
+            "state": "VALUE",
+            "value": "3"
+          },
+          "annual.3.cash_adjustments": {
+            "state": "VALUE",
+            "value": "0"
+          },
+          "annual.4.cash_tax": {
+            "state": "VALUE",
+            "value": "2"
+          },
+          "annual.4.tax_rate": {
+            "state": "NULL",
+            "value": null
+          },
+          "annual.4.da": {
+            "state": "VALUE",
+            "value": "2"
+          },
+          "annual.4.ebitda": {
+            "state": "VALUE",
+            "value": "14"
+          },
+          "annual.4.ending_nwc": {
+            "state": "VALUE",
+            "value": "6"
+          },
+          "annual.4.capex": {
+            "state": "VALUE",
+            "value": "3"
+          },
+          "annual.4.cash_adjustments": {
+            "state": "VALUE",
+            "value": "0"
+          },
+          "annual.5.cash_tax": {
+            "state": "VALUE",
+            "value": "2"
+          },
+          "annual.5.tax_rate": {
+            "state": "NULL",
+            "value": null
+          },
+          "annual.5.da": {
+            "state": "VALUE",
+            "value": "2"
+          },
+          "annual.5.ebitda": {
+            "state": "VALUE",
+            "value": "14"
+          },
+          "annual.5.ending_nwc": {
+            "state": "VALUE",
+            "value": "6"
+          },
+          "annual.5.capex": {
+            "state": "VALUE",
+            "value": "3"
+          },
+          "annual.5.cash_adjustments": {
+            "state": "VALUE",
+            "value": "0"
+          },
+          "tranches.term.kind": {
+            "state": "VALUE",
+            "value": "TERM"
+          },
+          "tranches.term.priority": {
+            "state": "VALUE",
+            "value": 1
+          },
+          "tranches.term.maturity_period": {
+            "state": "VALUE",
+            "value": 5
+          },
+          "tranches.term.initial_balance": {
+            "state": "VALUE",
+            "value": "48"
+          },
+          "tranches.term.limit": {
+            "state": "VALUE",
+            "value": "48"
+          },
+          "tranches.term.amortization_rate": {
+            "state": "VALUE",
+            "value": "0.05"
+          },
+          "tranches.term.rates": {
+            "state": "VALUE",
+            "value": [
+              "0.10",
+              "0.10",
+              "0.10",
+              "0.10",
+              "0.10"
+            ]
+          },
+          "tranches.term.rates.1": {
+            "state": "VALUE",
+            "value": "0.10"
+          },
+          "tranches.term.rates.2": {
+            "state": "VALUE",
+            "value": "0.10"
+          },
+          "tranches.term.rates.3": {
+            "state": "VALUE",
+            "value": "0.10"
+          },
+          "tranches.term.rates.4": {
+            "state": "VALUE",
+            "value": "0.10"
+          },
+          "tranches.term.rates.5": {
+            "state": "VALUE",
+            "value": "0.10"
+          },
+          "exit.multiple": {
+            "state": "VALUE",
+            "value": "5"
+          },
+          "exit.costs": {
+            "state": "VALUE",
+            "value": "2"
+          },
+          "exit.terminal_settlement.timing_status": {
+            "state": "VALUE",
+            "value": "APPROVED_HYPOTHETICAL"
+          },
+          "exit.terminal_settlement.authority": {
+            "state": "VALUE",
+            "value": "Public fictional demonstration only; legal timing unverified"
+          },
+          "exit.terminal_settlement.eligible_tranche_ids": {
+            "state": "VALUE",
+            "value": [
+              "term"
+            ]
+          }
+        },
+        "expected": {
+          "transaction.entry_ev": {
+            "state": "VALUE",
+            "value": "80"
+          },
+          "transaction.existing_debt": {
+            "state": "VALUE",
+            "value": "8"
+          },
+          "transaction.existing_cash": {
+            "state": "VALUE",
+            "value": "2"
+          },
+          "transaction.entry_fees": {
+            "state": "VALUE",
+            "value": "4"
+          },
+          "transaction.opening_cash": {
+            "state": "VALUE",
+            "value": "4"
+          },
+          "transaction.minimum_cash": {
+            "state": "VALUE",
+            "value": "4"
+          },
+          "transaction.other_equity": {
+            "state": "VALUE",
+            "value": "0"
+          },
+          "transaction.sponsor_exit_ownership": {
+            "state": "VALUE",
+            "value": "1"
+          },
+          "opening_nwc": {
+            "state": "VALUE",
+            "value": "6"
+          },
+          "sweep_fraction": {
+            "state": "VALUE",
+            "value": "1"
+          },
+          "annual.1.cash_tax": {
+            "state": "VALUE",
+            "value": "2"
+          },
+          "annual.1.tax_rate": {
+            "state": "NULL",
+            "value": null
+          },
+          "annual.1.da": {
+            "state": "VALUE",
+            "value": "2"
+          },
+          "annual.1.ebitda": {
+            "state": "VALUE",
+            "value": "14"
+          },
+          "annual.1.ending_nwc": {
+            "state": "VALUE",
+            "value": "6"
+          },
+          "annual.1.capex": {
+            "state": "VALUE",
+            "value": "3"
+          },
+          "annual.1.cash_adjustments": {
+            "state": "VALUE",
+            "value": "0"
+          },
+          "annual.2.cash_tax": {
+            "state": "VALUE",
+            "value": "2"
+          },
+          "annual.2.tax_rate": {
+            "state": "NULL",
+            "value": null
+          },
+          "annual.2.da": {
+            "state": "VALUE",
+            "value": "2"
+          },
+          "annual.2.ebitda": {
+            "state": "VALUE",
+            "value": "14"
+          },
+          "annual.2.ending_nwc": {
+            "state": "VALUE",
+            "value": "6"
+          },
+          "annual.2.capex": {
+            "state": "VALUE",
+            "value": "3"
+          },
+          "annual.2.cash_adjustments": {
+            "state": "VALUE",
+            "value": "0"
+          },
+          "annual.3.cash_tax": {
+            "state": "VALUE",
+            "value": "2"
+          },
+          "annual.3.tax_rate": {
+            "state": "NULL",
+            "value": null
+          },
+          "annual.3.da": {
+            "state": "VALUE",
+            "value": "2"
+          },
+          "annual.3.ebitda": {
+            "state": "VALUE",
+            "value": "14"
+          },
+          "annual.3.ending_nwc": {
+            "state": "VALUE",
+            "value": "6"
+          },
+          "annual.3.capex": {
+            "state": "VALUE",
+            "value": "3"
+          },
+          "annual.3.cash_adjustments": {
+            "state": "VALUE",
+            "value": "0"
+          },
+          "annual.4.cash_tax": {
+            "state": "VALUE",
+            "value": "2"
+          },
+          "annual.4.tax_rate": {
+            "state": "NULL",
+            "value": null
+          },
+          "annual.4.da": {
+            "state": "VALUE",
+            "value": "2"
+          },
+          "annual.4.ebitda": {
+            "state": "VALUE",
+            "value": "14"
+          },
+          "annual.4.ending_nwc": {
+            "state": "VALUE",
+            "value": "6"
+          },
+          "annual.4.capex": {
+            "state": "VALUE",
+            "value": "3"
+          },
+          "annual.4.cash_adjustments": {
+            "state": "VALUE",
+            "value": "0"
+          },
+          "annual.5.cash_tax": {
+            "state": "VALUE",
+            "value": "2"
+          },
+          "annual.5.tax_rate": {
+            "state": "NULL",
+            "value": null
+          },
+          "annual.5.da": {
+            "state": "VALUE",
+            "value": "2"
+          },
+          "annual.5.ebitda": {
+            "state": "VALUE",
+            "value": "14"
+          },
+          "annual.5.ending_nwc": {
+            "state": "VALUE",
+            "value": "6"
+          },
+          "annual.5.capex": {
+            "state": "VALUE",
+            "value": "3"
+          },
+          "annual.5.cash_adjustments": {
+            "state": "VALUE",
+            "value": "0"
+          },
+          "tranches.term.kind": {
+            "state": "VALUE",
+            "value": "TERM"
+          },
+          "tranches.term.priority": {
+            "state": "VALUE",
+            "value": 1
+          },
+          "tranches.term.maturity_period": {
+            "state": "VALUE",
+            "value": 5
+          },
+          "tranches.term.initial_balance": {
+            "state": "VALUE",
+            "value": "48"
+          },
+          "tranches.term.limit": {
+            "state": "VALUE",
+            "value": "48"
+          },
+          "tranches.term.amortization_rate": {
+            "state": "VALUE",
+            "value": "0.05"
+          },
+          "tranches.term.rates": {
+            "state": "VALUE",
+            "value": [
+              "0.10",
+              "0.10",
+              "0.10",
+              "0.10",
+              "0.10"
+            ]
+          },
+          "tranches.term.rates.1": {
+            "state": "VALUE",
+            "value": "0.10"
+          },
+          "tranches.term.rates.2": {
+            "state": "VALUE",
+            "value": "0.10"
+          },
+          "tranches.term.rates.3": {
+            "state": "VALUE",
+            "value": "0.10"
+          },
+          "tranches.term.rates.4": {
+            "state": "VALUE",
+            "value": "0.10"
+          },
+          "tranches.term.rates.5": {
+            "state": "VALUE",
+            "value": "0.10"
+          },
+          "exit.multiple": {
+            "state": "VALUE",
+            "value": "5"
+          },
+          "exit.costs": {
+            "state": "VALUE",
+            "value": "2"
+          },
+          "exit.terminal_settlement.timing_status": {
+            "state": "VALUE",
+            "value": "APPROVED_HYPOTHETICAL"
+          },
+          "exit.terminal_settlement.authority": {
+            "state": "VALUE",
+            "value": "Public fictional demonstration only; legal timing unverified"
+          },
+          "exit.terminal_settlement.eligible_tranche_ids": {
+            "state": "VALUE",
+            "value": [
+              "term"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "check": "missing_inputs",
+      "status": "PASS",
+      "detail": {
+        "actual": [],
+        "expected": []
+      }
+    },
+    {
+      "check": "horizon",
+      "status": "PASS",
+      "detail": {
+        "actual": 5,
+        "expected": 5
+      }
+    },
+    {
+      "check": "time_basis",
+      "status": "PASS",
+      "detail": {
+        "actual": "SYNTHETIC_ANNUAL",
+        "expected": "SYNTHETIC_ANNUAL"
+      }
+    },
+    {
+      "check": "unvalidated_calculator_state",
+      "status": "PASS",
+      "detail": {
+        "actual": "UNVALIDATED",
+        "expected": "UNVALIDATED"
+      }
+    },
+    {
+      "check": "not_investment_approval",
+      "status": "PASS",
+      "detail": {
+        "actual": false,
+        "expected": false
+      }
+    },
+    {
+      "check": "not_full_underwriting",
+      "status": "PASS",
+      "detail": {
+        "actual": false,
+        "expected": false
+      }
+    },
+    {
+      "check": "entry.purchase_equity",
+      "status": "PASS",
+      "detail": {
+        "actual": "74",
+        "expected": "74",
+        "tolerance": "1E-20"
+      }
+    },
+    {
+      "check": "entry.uses",
+      "status": "PASS",
+      "detail": {
+        "actual": "90",
+        "expected": "90",
+        "tolerance": "1E-20"
+      }
+    },
+    {
+      "check": "entry.new_debt",
+      "status": "PASS",
+      "detail": {
+        "actual": "48",
+        "expected": "48",
+        "tolerance": "1E-20"
+      }
+    },
+    {
+      "check": "entry.other_equity",
+      "status": "PASS",
+      "detail": {
+        "actual": "0",
+        "expected": "0",
+        "tolerance": "1E-20"
+      }
+    },
+    {
+      "check": "entry.sponsor_equity",
+      "status": "PASS",
+      "detail": {
+        "actual": "40",
+        "expected": "40",
+        "tolerance": "1E-20"
+      }
+    },
+    {
+      "check": "entry.sources",
+      "status": "PASS",
+      "detail": {
+        "actual": "90",
+        "expected": "90",
+        "tolerance": "1E-20"
+      }
+    },
+    {
+      "check": "positive_sponsor_equity",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "sources_equal_uses",
+      "status": "PASS",
+      "detail": {
+        "actual": "90",
+        "expected": "90",
+        "tolerance": "1E-20"
+      }
+    },
+    {
+      "check": "operating_status",
+      "status": "PASS",
+      "detail": {
+        "actual": "CALCULATED",
+        "expected": "CALCULATED"
+      }
+    },
+    {
+      "check": "annual_count",
+      "status": "PASS",
+      "detail": {
+        "actual": 5,
+        "expected": 5
+      }
+    },
+    {
+      "check": "year1.period",
+      "status": "PASS",
+      "detail": {
+        "actual": 1,
+        "expected": 1
+      }
+    },
+    {
+      "check": "year1.source.ebitda",
+      "status": "PASS",
+      "detail": {
+        "actual": "14",
+        "expected": "14",
+        "tolerance": "1E-20"
+      }
+    },
+    {
+      "check": "year1.source.da",
+      "status": "PASS",
+      "detail": {
+        "actual": "2",
+        "expected": "2",
+        "tolerance": "1E-20"
+      }
+    },
+    {
+      "check": "year1.source.cash_adjustments",
+      "status": "PASS",
+      "detail": {
+        "actual": "0",
+        "expected": "0",
+        "tolerance": "1E-20"
+      }
+    },
+    {
+      "check": "year1.source.capex",
+      "status": "PASS",
+      "detail": {
+        "actual": "3",
+        "expected": "3",
+        "tolerance": "1E-20"
+      }
+    },
+    {
+      "check": "year1.source.ending_nwc",
+      "status": "PASS",
+      "detail": {
+        "actual": "6",
+        "expected": "6",
+        "tolerance": "1E-20"
+      }
+    },
+    {
+      "check": "year1.change_nwc",
+      "status": "PASS",
+      "detail": {
+        "actual": "0",
+        "expected": "0",
+        "tolerance": "1E-20"
+      }
+    },
+    {
+      "check": "year1.beginning_cash",
+      "status": "PASS",
+      "detail": {
+        "actual": "4",
+        "expected": "4",
+        "tolerance": "1E-20"
+      }
+    },
+    {
+      "check": "year1.beginning_debt",
+      "status": "PASS",
+      "detail": {
+        "actual": "48",
+        "expected": "48",
+        "tolerance": "1E-20"
+      }
+    },
+    {
+      "check": "year1.tranche_ids",
+      "status": "PASS",
+      "detail": {
+        "actual": [
+          "term"
+        ],
+        "expected": [
+          "term"
+        ]
+      }
+    },
+    {
+      "check": "year1.term.beginning",
+      "status": "PASS",
+      "detail": {
+        "actual": "48",
+        "expected": "48",
+        "tolerance": "1E-20"
+      }
+    },
+    {
+      "check": "year1.term.interest",
+      "status": "PASS",
+      "detail": {
+        "actual": "4.80",
+        "expected": "4.80",
+        "tolerance": "1E-20"
+      }
+    },
+    {
+      "check": "year1.term.due",
+      "status": "PASS",
+      "detail": {
+        "actual": "2.40",
+        "expected": "2.40",
+        "tolerance": "1E-20"
+      }
+    },
+    {
+      "check": "year1.interest_sum",
+      "status": "PASS",
+      "detail": {
+        "actual": "4.80",
+        "expected": "4.80",
+        "tolerance": "1E-20"
+      }
+    },
+    {
+      "check": "year1.cash_tax",
+      "status": "PASS",
+      "detail": {
+        "actual": "2",
+        "expected": "2",
+        "tolerance": "1E-20"
+      }
+    },
+    {
+      "check": "year1.cfo",
+      "status": "PASS",
+      "detail": {
+        "actual": "7.20",
+        "expected": "7.20",
+        "tolerance": "1E-20"
+      }
+    },
+    {
+      "check": "year1.cash_available_before_principal",
+      "status": "PASS",
+      "detail": {
+        "actual": "4.20",
+        "expected": "4.20",
+        "tolerance": "1E-20"
+      }
+    },
+    {
+      "check": "year1.available_liquidity",
+      "status": "PASS",
+      "detail": {
+        "actual": "8.20",
+        "expected": "8.20",
+        "tolerance": "1E-20"
+      }
+    },
+    {
+      "check": "year1.mandatory_due",
+      "status": "PASS",
+      "detail": {
+        "actual": "2.40",
+        "expected": "2.40",
+        "tolerance": "1E-20"
+      }
+    },
+    {
+      "check": "year1.term.draw_priority_capacity",
+      "status": "PASS",
+      "detail": {
+        "actual": "0",
+        "expected": "0",
+        "tolerance": "1E-20"
+      }
+    },
+    {
+      "check": "year1.draw_sum",
+      "status": "PASS",
+      "detail": {
+        "actual": "0",
+        "expected": "0",
+        "tolerance": "1E-20"
+      }
+    },
+    {
+      "check": "year1.funding_need_exact",
+      "status": "PASS",
+      "detail": {
+        "actual": "0",
+        "expected": "0",
+        "tolerance": "1E-20"
+      }
+    },
+    {
+      "check": "year1.status",
+      "status": "PASS",
+      "detail": {
+        "actual": "CALCULATED",
+        "expected": "CALCULATED"
+      }
+    },
+    {
+      "check": "year1.term.mandatory_paid",
+      "status": "PASS",
+      "detail": {
+        "actual": "2.40",
+        "expected": "2.40",
+        "tolerance": "1E-20"
+      }
+    },
+    {
+      "check": "year1.term.sweep_priority_cap",
+      "status": "PASS",
+      "detail": {
+        "actual": "1.80",
+        "expected": "1.80",
+        "tolerance": "1E-20"
+      }
+    },
+    {
+      "check": "year1.term.roll_forward",
+      "status": "PASS",
+      "detail": {
+        "actual": "43.80",
+        "expected": "43.80",
+        "tolerance": "1E-20"
+      }
+    },
+    {
+      "check": "year1.term.capacity",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "year1.repayment_sum",
+      "status": "PASS",
+      "detail": {
+        "actual": "4.20",
+        "expected": "4.20",
+        "tolerance": "1E-20"
+      }
+    },
+    {
+      "check": "year1.cash_roll",
+      "status": "PASS",
+      "detail": {
+        "actual": "4.00",
+        "expected": "4.00",
+        "tolerance": "1E-20"
+      }
+    },
+    {
+      "check": "year1.debt_sum",
+      "status": "PASS",
+      "detail": {
+        "actual": "43.80",
+        "expected": "43.80",
+        "tolerance": "1E-20"
+      }
+    },
+    {
+      "check": "year1.net_debt",
+      "status": "PASS",
+      "detail": {
+        "actual": "39.80",
+        "expected": "39.80",
+        "tolerance": "1E-20"
+      }
+    },
+    {
+      "check": "year1.net_leverage",
+      "status": "PASS",
+      "detail": {
+        "actual": "2.84285714285714285714285714285714285714285714285714285714286",
+        "expected": "2.84285714285714285714285714285714285714285714285714285714286",
+        "tolerance": "1E-20"
+      }
+    },
+    {
+      "check": "year1.minimum_cash",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "year2.period",
+      "status": "PASS",
+      "detail": {
+        "actual": 2,
+        "expected": 2
+      }
+    },
+    {
+      "check": "year2.source.ebitda",
+      "status": "PASS",
+      "detail": {
+        "actual": "14",
+        "expected": "14",
+        "tolerance": "1E-20"
+      }
+    },
+    {
+      "check": "year2.source.da",
+      "status": "PASS",
+      "detail": {
+        "actual": "2",
+        "expected": "2",
+        "tolerance": "1E-20"
+      }
+    },
+    {
+      "check": "year2.source.cash_adjustments",
+      "status": "PASS",
+      "detail": {
+        "actual": "0",
+        "expected": "0",
+        "tolerance": "1E-20"
+      }
+    },
+    {
+      "check": "year2.source.capex",
+      "status": "PASS",
+      "detail": {
+        "actual": "3",
+        "expected": "3",
+        "tolerance": "1E-20"
+      }
+    },
+    {
+      "check": "year2.source.ending_nwc",
+      "status": "PASS",
+      "detail": {
+        "actual": "6",
+        "expected": "6",
+        "tolerance": "1E-20"
+      }
+    },
+    {
+      "check": "year2.change_nwc",
+      "status": "PASS",
+      "detail": {
+        "actual": "0",
+        "expected": "0",
+        "tolerance": "1E-20"
+      }
+    },
+    {
+      "check": "year2.beginning_cash",
+      "status": "PASS",
+      "detail": {
+        "actual": "4.00",
+        "expected": "4.00",
+        "tolerance": "1E-20"
+      }
+    },
+    {
+      "check": "year2.beginning_debt",
+      "status": "PASS",
+      "detail": {
+        "actual": "43.80",
+        "expected": "43.80",
+        "tolerance": "1E-20"
+      }
+    },
+    {
+      "check": "year2.tranche_ids",
+      "status": "PASS",
+      "detail": {
+        "actual": [
+          "term"
+        ],
+        "expected": [
+          "term"
+        ]
+      }
+    },
+    {
+      "check": "year2.term.beginning",
+      "status": "PASS",
+      "detail": {
+        "actual": "43.80",
+        "expected": "43.80",
+        "tolerance": "1E-20"
+      }
+    },
+    {
+      "check": "year2.term.interest",
+      "status": "PASS",
+      "detail": {
+        "actual": "4.3800",
+        "expected": "4.3800",
+        "tolerance": "1E-20"
+      }
+    },
+    {
+      "check": "year2.term.due",
+      "status": "PASS",
+      "detail": {
+        "actual": "2.40",
+        "expected": "2.40",
+        "tolerance": "1E-20"
+      }
+    },
+    {
+      "check": "year2.interest_sum",
+      "status": "PASS",
+      "detail": {
+        "actual": "4.3800",
+        "expected": "4.3800",
+        "tolerance": "1E-20"
+      }
+    },
+    {
+      "check": "year2.cash_tax",
+      "status": "PASS",
+      "detail": {
+        "actual": "2",
+        "expected": "2",
+        "tolerance": "1E-20"
+      }
+    },
+    {
+      "check": "year2.cfo",
+      "status": "PASS",
+      "detail": {
+        "actual": "7.6200",
+        "expected": "7.6200",
+        "tolerance": "1E-20"
+      }
+    },
+    {
+      "check": "year2.cash_available_before_principal",
+      "status": "PASS",
+      "detail": {
+        "actual": "4.6200",
+        "expected": "4.6200",
+        "tolerance": "1E-20"
+      }
+    },
+    {
+      "check": "year2.available_liquidity",
+      "status": "PASS",
+      "detail": {
+        "actual": "8.6200",
+        "expected": "8.6200",
+        "tolerance": "1E-20"
+      }
+    },
+    {
+      "check": "year2.mandatory_due",
+      "status": "PASS",
+      "detail": {
+        "actual": "2.40",
+        "expected": "2.40",
+        "tolerance": "1E-20"
+      }
+    },
+    {
+      "check": "year2.term.draw_priority_capacity",
+      "status": "PASS",
+      "detail": {
+        "actual": "0",
+        "expected": "0",
+        "tolerance": "1E-20"
+      }
+    },
+    {
+      "check": "year2.draw_sum",
+      "status": "PASS",
+      "detail": {
+        "actual": "0",
+        "expected": "0",
+        "tolerance": "1E-20"
+      }
+    },
+    {
+      "check": "year2.funding_need_exact",
+      "status": "PASS",
+      "detail": {
+        "actual": "0",
+        "expected": "0",
+        "tolerance": "1E-20"
+      }
+    },
+    {
+      "check": "year2.status",
+      "status": "PASS",
+      "detail": {
+        "actual": "CALCULATED",
+        "expected": "CALCULATED"
+      }
+    },
+    {
+      "check": "year2.term.mandatory_paid",
+      "status": "PASS",
+      "detail": {
+        "actual": "2.40",
+        "expected": "2.40",
+        "tolerance": "1E-20"
+      }
+    },
+    {
+      "check": "year2.term.sweep_priority_cap",
+      "status": "PASS",
+      "detail": {
+        "actual": "2.2200",
+        "expected": "2.2200",
+        "tolerance": "1E-20"
+      }
+    },
+    {
+      "check": "year2.term.roll_forward",
+      "status": "PASS",
+      "detail": {
+        "actual": "39.1800",
+        "expected": "39.1800",
+        "tolerance": "1E-20"
+      }
+    },
+    {
+      "check": "year2.term.capacity",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "year2.repayment_sum",
+      "status": "PASS",
+      "detail": {
+        "actual": "4.6200",
+        "expected": "4.6200",
+        "tolerance": "1E-20"
+      }
+    },
+    {
+      "check": "year2.cash_roll",
+      "status": "PASS",
+      "detail": {
+        "actual": "4.0000",
+        "expected": "4.0000",
+        "tolerance": "1E-20"
+      }
+    },
+    {
+      "check": "year2.debt_sum",
+      "status": "PASS",
+      "detail": {
+        "actual": "39.1800",
+        "expected": "39.1800",
+        "tolerance": "1E-20"
+      }
+    },
+    {
+      "check": "year2.net_debt",
+      "status": "PASS",
+      "detail": {
+        "actual": "35.1800",
+        "expected": "35.1800",
+        "tolerance": "1E-20"
+      }
+    },
+    {
+      "check": "year2.net_leverage",
+      "status": "PASS",
+      "detail": {
+        "actual": "2.51285714285714285714285714285714285714285714285714285714286",
+        "expected": "2.51285714285714285714285714285714285714285714285714285714286",
+        "tolerance": "1E-20"
+      }
+    },
+    {
+      "check": "year2.minimum_cash",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "year3.period",
+      "status": "PASS",
+      "detail": {
+        "actual": 3,
+        "expected": 3
+      }
+    },
+    {
+      "check": "year3.source.ebitda",
+      "status": "PASS",
+      "detail": {
+        "actual": "14",
+        "expected": "14",
+        "tolerance": "1E-20"
+      }
+    },
+    {
+      "check": "year3.source.da",
+      "status": "PASS",
+      "detail": {
+        "actual": "2",
+        "expected": "2",
+        "tolerance": "1E-20"
+      }
+    },
+    {
+      "check": "year3.source.cash_adjustments",
+      "status": "PASS",
+      "detail": {
+        "actual": "0",
+        "expected": "0",
+        "tolerance": "1E-20"
+      }
+    },
+    {
+      "check": "year3.source.capex",
+      "status": "PASS",
+      "detail": {
+        "actual": "3",
+        "expected": "3",
+        "tolerance": "1E-20"
+      }
+    },
+    {
+      "check": "year3.source.ending_nwc",
+      "status": "PASS",
+      "detail": {
+        "actual": "6",
+        "expected": "6",
+        "tolerance": "1E-20"
+      }
+    },
+    {
+      "check": "year3.change_nwc",
+      "status": "PASS",
+      "detail": {
+        "actual": "0",
+        "expected": "0",
+        "tolerance": "1E-20"
+      }
+    },
+    {
+      "check": "year3.beginning_cash",
+      "status": "PASS",
+      "detail": {
+        "actual": "4.0000",
+        "expected": "4.0000",
+        "tolerance": "1E-20"
+      }
+    },
+    {
+      "check": "year3.beginning_debt",
+      "status": "PASS",
+      "detail": {
+        "actual": "39.1800",
+        "expected": "39.1800",
+        "tolerance": "1E-20"
+      }
+    },
+    {
+      "check": "year3.tranche_ids",
+      "status": "PASS",
+      "detail": {
+        "actual": [
+          "term"
+        ],
+        "expected": [
+          "term"
+        ]
+      }
+    },
+    {
+      "check": "year3.term.beginning",
+      "status": "PASS",
+      "detail": {
+        "actual": "39.1800",
+        "expected": "39.1800",
+        "tolerance": "1E-20"
+      }
+    },
+    {
+      "check": "year3.term.interest",
+      "status": "PASS",
+      "detail": {
+        "actual": "3.918000",
+        "expected": "3.918000",
+        "tolerance": "1E-20"
+      }
+    },
+    {
+      "check": "year3.term.due",
+      "status": "PASS",
+      "detail": {
+        "actual": "2.40",
+        "expected": "2.40",
+        "tolerance": "1E-20"
+      }
+    },
+    {
+      "check": "year3.interest_sum",
+      "status": "PASS",
+      "detail": {
+        "actual": "3.918000",
+        "expected": "3.918000",
+        "tolerance": "1E-20"
+      }
+    },
+    {
+      "check": "year3.cash_tax",
+      "status": "PASS",
+      "detail": {
+        "actual": "2",
+        "expected": "2",
+        "tolerance": "1E-20"
+      }
+    },
+    {
+      "check": "year3.cfo",
+      "status": "PASS",
+      "detail": {
+        "actual": "8.082000",
+        "expected": "8.082000",
+        "tolerance": "1E-20"
+      }
+    },
+    {
+      "check": "year3.cash_available_before_principal",
+      "status": "PASS",
+      "detail": {
+        "actual": "5.082000",
+        "expected": "5.082000",
+        "tolerance": "1E-20"
+      }
+    },
+    {
+      "check": "year3.available_liquidity",
+      "status": "PASS",
+      "detail": {
+        "actual": "9.082000",
+        "expected": "9.082000",
+        "tolerance": "1E-20"
+      }
+    },
+    {
+      "check": "year3.mandatory_due",
+      "status": "PASS",
+      "detail": {
+        "actual": "2.40",
+        "expected": "2.40",
+        "tolerance": "1E-20"
+      }
+    },
+    {
+      "check": "year3.term.draw_priority_capacity",
+      "status": "PASS",
+      "detail": {
+        "actual": "0",
+        "expected": "0",
+        "tolerance": "1E-20"
+      }
+    },
+    {
+      "check": "year3.draw_sum",
+      "status": "PASS",
+      "detail": {
+        "actual": "0",
+        "expected": "0",
+        "tolerance": "1E-20"
+      }
+    },
+    {
+      "check": "year3.funding_need_exact",
+      "status": "PASS",
+      "detail": {
+        "actual": "0",
+        "expected": "0",
+        "tolerance": "1E-20"
+      }
+    },
+    {
+      "check": "year3.status",
+      "status": "PASS",
+      "detail": {
+        "actual": "CALCULATED",
+        "expected": "CALCULATED"
+      }
+    },
+    {
+      "check": "year3.term.mandatory_paid",
+      "status": "PASS",
+      "detail": {
+        "actual": "2.40",
+        "expected": "2.40",
+        "tolerance": "1E-20"
+      }
+    },
+    {
+      "check": "year3.term.sweep_priority_cap",
+      "status": "PASS",
+      "detail": {
+        "actual": "2.682000",
+        "expected": "2.682000",
+        "tolerance": "1E-20"
+      }
+    },
+    {
+      "check": "year3.term.roll_forward",
+      "status": "PASS",
+      "detail": {
+        "actual": "34.098000",
+        "expected": "34.098000",
+        "tolerance": "1E-20"
+      }
+    },
+    {
+      "check": "year3.term.capacity",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "year3.repayment_sum",
+      "status": "PASS",
+      "detail": {
+        "actual": "5.082000",
+        "expected": "5.082000",
+        "tolerance": "1E-20"
+      }
+    },
+    {
+      "check": "year3.cash_roll",
+      "status": "PASS",
+      "detail": {
+        "actual": "4.000000",
+        "expected": "4.000000",
+        "tolerance": "1E-20"
+      }
+    },
+    {
+      "check": "year3.debt_sum",
+      "status": "PASS",
+      "detail": {
+        "actual": "34.098000",
+        "expected": "34.098000",
+        "tolerance": "1E-20"
+      }
+    },
+    {
+      "check": "year3.net_debt",
+      "status": "PASS",
+      "detail": {
+        "actual": "30.098000",
+        "expected": "30.098000",
+        "tolerance": "1E-20"
+      }
+    },
+    {
+      "check": "year3.net_leverage",
+      "status": "PASS",
+      "detail": {
+        "actual": "2.14985714285714285714285714285714285714285714285714285714286",
+        "expected": "2.14985714285714285714285714285714285714285714285714285714286",
+        "tolerance": "1E-20"
+      }
+    },
+    {
+      "check": "year3.minimum_cash",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "year4.period",
+      "status": "PASS",
+      "detail": {
+        "actual": 4,
+        "expected": 4
+      }
+    },
+    {
+      "check": "year4.source.ebitda",
+      "status": "PASS",
+      "detail": {
+        "actual": "14",
+        "expected": "14",
+        "tolerance": "1E-20"
+      }
+    },
+    {
+      "check": "year4.source.da",
+      "status": "PASS",
+      "detail": {
+        "actual": "2",
+        "expected": "2",
+        "tolerance": "1E-20"
+      }
+    },
+    {
+      "check": "year4.source.cash_adjustments",
+      "status": "PASS",
+      "detail": {
+        "actual": "0",
+        "expected": "0",
+        "tolerance": "1E-20"
+      }
+    },
+    {
+      "check": "year4.source.capex",
+      "status": "PASS",
+      "detail": {
+        "actual": "3",
+        "expected": "3",
+        "tolerance": "1E-20"
+      }
+    },
+    {
+      "check": "year4.source.ending_nwc",
+      "status": "PASS",
+      "detail": {
+        "actual": "6",
+        "expected": "6",
+        "tolerance": "1E-20"
+      }
+    },
+    {
+      "check": "year4.change_nwc",
+      "status": "PASS",
+      "detail": {
+        "actual": "0",
+        "expected": "0",
+        "tolerance": "1E-20"
+      }
+    },
+    {
+      "check": "year4.beginning_cash",
+      "status": "PASS",
+      "detail": {
+        "actual": "4.000000",
+        "expected": "4.000000",
+        "tolerance": "1E-20"
+      }
+    },
+    {
+      "check": "year4.beginning_debt",
+      "status": "PASS",
+      "detail": {
+        "actual": "34.098000",
+        "expected": "34.098000",
+        "tolerance": "1E-20"
+      }
+    },
+    {
+      "check": "year4.tranche_ids",
+      "status": "PASS",
+      "detail": {
+        "actual": [
+          "term"
+        ],
+        "expected": [
+          "term"
+        ]
+      }
+    },
+    {
+      "check": "year4.term.beginning",
+      "status": "PASS",
+      "detail": {
+        "actual": "34.098000",
+        "expected": "34.098000",
+        "tolerance": "1E-20"
+      }
+    },
+    {
+      "check": "year4.term.interest",
+      "status": "PASS",
+      "detail": {
+        "actual": "3.40980000",
+        "expected": "3.40980000",
+        "tolerance": "1E-20"
+      }
+    },
+    {
+      "check": "year4.term.due",
+      "status": "PASS",
+      "detail": {
+        "actual": "2.40",
+        "expected": "2.40",
+        "tolerance": "1E-20"
+      }
+    },
+    {
+      "check": "year4.interest_sum",
+      "status": "PASS",
+      "detail": {
+        "actual": "3.40980000",
+        "expected": "3.40980000",
+        "tolerance": "1E-20"
+      }
+    },
+    {
+      "check": "year4.cash_tax",
+      "status": "PASS",
+      "detail": {
+        "actual": "2",
+        "expected": "2",
+        "tolerance": "1E-20"
+      }
+    },
+    {
+      "check": "year4.cfo",
+      "status": "PASS",
+      "detail": {
+        "actual": "8.59020000",
+        "expected": "8.59020000",
+        "tolerance": "1E-20"
+      }
+    },
+    {
+      "check": "year4.cash_available_before_principal",
+      "status": "PASS",
+      "detail": {
+        "actual": "5.59020000",
+        "expected": "5.59020000",
+        "tolerance": "1E-20"
+      }
+    },
+    {
+      "check": "year4.available_liquidity",
+      "status": "PASS",
+      "detail": {
+        "actual": "9.59020000",
+        "expected": "9.59020000",
+        "tolerance": "1E-20"
+      }
+    },
+    {
+      "check": "year4.mandatory_due",
+      "status": "PASS",
+      "detail": {
+        "actual": "2.40",
+        "expected": "2.40",
+        "tolerance": "1E-20"
+      }
+    },
+    {
+      "check": "year4.term.draw_priority_capacity",
+      "status": "PASS",
+      "detail": {
+        "actual": "0",
+        "expected": "0",
+        "tolerance": "1E-20"
+      }
+    },
+    {
+      "check": "year4.draw_sum",
+      "status": "PASS",
+      "detail": {
+        "actual": "0",
+        "expected": "0",
+        "tolerance": "1E-20"
+      }
+    },
+    {
+      "check": "year4.funding_need_exact",
+      "status": "PASS",
+      "detail": {
+        "actual": "0",
+        "expected": "0",
+        "tolerance": "1E-20"
+      }
+    },
+    {
+      "check": "year4.status",
+      "status": "PASS",
+      "detail": {
+        "actual": "CALCULATED",
+        "expected": "CALCULATED"
+      }
+    },
+    {
+      "check": "year4.term.mandatory_paid",
+      "status": "PASS",
+      "detail": {
+        "actual": "2.40",
+        "expected": "2.40",
+        "tolerance": "1E-20"
+      }
+    },
+    {
+      "check": "year4.term.sweep_priority_cap",
+      "status": "PASS",
+      "detail": {
+        "actual": "3.19020000",
+        "expected": "3.19020000",
+        "tolerance": "1E-20"
+      }
+    },
+    {
+      "check": "year4.term.roll_forward",
+      "status": "PASS",
+      "detail": {
+        "actual": "28.50780000",
+        "expected": "28.50780000",
+        "tolerance": "1E-20"
+      }
+    },
+    {
+      "check": "year4.term.capacity",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "year4.repayment_sum",
+      "status": "PASS",
+      "detail": {
+        "actual": "5.59020000",
+        "expected": "5.59020000",
+        "tolerance": "1E-20"
+      }
+    },
+    {
+      "check": "year4.cash_roll",
+      "status": "PASS",
+      "detail": {
+        "actual": "4.00000000",
+        "expected": "4.00000000",
+        "tolerance": "1E-20"
+      }
+    },
+    {
+      "check": "year4.debt_sum",
+      "status": "PASS",
+      "detail": {
+        "actual": "28.50780000",
+        "expected": "28.50780000",
+        "tolerance": "1E-20"
+      }
+    },
+    {
+      "check": "year4.net_debt",
+      "status": "PASS",
+      "detail": {
+        "actual": "24.50780000",
+        "expected": "24.50780000",
+        "tolerance": "1E-20"
+      }
+    },
+    {
+      "check": "year4.net_leverage",
+      "status": "PASS",
+      "detail": {
+        "actual": "1.75055714285714285714285714285714285714285714285714285714286",
+        "expected": "1.75055714285714285714285714285714285714285714285714285714286",
+        "tolerance": "1E-20"
+      }
+    },
+    {
+      "check": "year4.minimum_cash",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "year5.period",
+      "status": "PASS",
+      "detail": {
+        "actual": 5,
+        "expected": 5
+      }
+    },
+    {
+      "check": "year5.source.ebitda",
+      "status": "PASS",
+      "detail": {
+        "actual": "14",
+        "expected": "14",
+        "tolerance": "1E-20"
+      }
+    },
+    {
+      "check": "year5.source.da",
+      "status": "PASS",
+      "detail": {
+        "actual": "2",
+        "expected": "2",
+        "tolerance": "1E-20"
+      }
+    },
+    {
+      "check": "year5.source.cash_adjustments",
+      "status": "PASS",
+      "detail": {
+        "actual": "0",
+        "expected": "0",
+        "tolerance": "1E-20"
+      }
+    },
+    {
+      "check": "year5.source.capex",
+      "status": "PASS",
+      "detail": {
+        "actual": "3",
+        "expected": "3",
+        "tolerance": "1E-20"
+      }
+    },
+    {
+      "check": "year5.source.ending_nwc",
+      "status": "PASS",
+      "detail": {
+        "actual": "6",
+        "expected": "6",
+        "tolerance": "1E-20"
+      }
+    },
+    {
+      "check": "year5.change_nwc",
+      "status": "PASS",
+      "detail": {
+        "actual": "0",
+        "expected": "0",
+        "tolerance": "1E-20"
+      }
+    },
+    {
+      "check": "year5.beginning_cash",
+      "status": "PASS",
+      "detail": {
+        "actual": "4.00000000",
+        "expected": "4.00000000",
+        "tolerance": "1E-20"
+      }
+    },
+    {
+      "check": "year5.beginning_debt",
+      "status": "PASS",
+      "detail": {
+        "actual": "28.50780000",
+        "expected": "28.50780000",
+        "tolerance": "1E-20"
+      }
+    },
+    {
+      "check": "year5.tranche_ids",
+      "status": "PASS",
+      "detail": {
+        "actual": [
+          "term"
+        ],
+        "expected": [
+          "term"
+        ]
+      }
+    },
+    {
+      "check": "year5.term.beginning",
+      "status": "PASS",
+      "detail": {
+        "actual": "28.50780000",
+        "expected": "28.50780000",
+        "tolerance": "1E-20"
+      }
+    },
+    {
+      "check": "year5.term.interest",
+      "status": "PASS",
+      "detail": {
+        "actual": "2.8507800000",
+        "expected": "2.8507800000",
+        "tolerance": "1E-20"
+      }
+    },
+    {
+      "check": "year5.term.due",
+      "status": "PASS",
+      "detail": {
+        "actual": "2.40",
+        "expected": "2.40",
+        "tolerance": "1E-20"
+      }
+    },
+    {
+      "check": "year5.interest_sum",
+      "status": "PASS",
+      "detail": {
+        "actual": "2.8507800000",
+        "expected": "2.8507800000",
+        "tolerance": "1E-20"
+      }
+    },
+    {
+      "check": "year5.cash_tax",
+      "status": "PASS",
+      "detail": {
+        "actual": "2",
+        "expected": "2",
+        "tolerance": "1E-20"
+      }
+    },
+    {
+      "check": "year5.cfo",
+      "status": "PASS",
+      "detail": {
+        "actual": "9.1492200000",
+        "expected": "9.1492200000",
+        "tolerance": "1E-20"
+      }
+    },
+    {
+      "check": "year5.cash_available_before_principal",
+      "status": "PASS",
+      "detail": {
+        "actual": "6.1492200000",
+        "expected": "6.1492200000",
+        "tolerance": "1E-20"
+      }
+    },
+    {
+      "check": "year5.available_liquidity",
+      "status": "PASS",
+      "detail": {
+        "actual": "10.1492200000",
+        "expected": "10.1492200000",
+        "tolerance": "1E-20"
+      }
+    },
+    {
+      "check": "year5.mandatory_due",
+      "status": "PASS",
+      "detail": {
+        "actual": "2.40",
+        "expected": "2.40",
+        "tolerance": "1E-20"
+      }
+    },
+    {
+      "check": "year5.term.draw_priority_capacity",
+      "status": "PASS",
+      "detail": {
+        "actual": "0",
+        "expected": "0",
+        "tolerance": "1E-20"
+      }
+    },
+    {
+      "check": "year5.draw_sum",
+      "status": "PASS",
+      "detail": {
+        "actual": "0",
+        "expected": "0",
+        "tolerance": "1E-20"
+      }
+    },
+    {
+      "check": "year5.funding_need_exact",
+      "status": "PASS",
+      "detail": {
+        "actual": "0",
+        "expected": "0",
+        "tolerance": "1E-20"
+      }
+    },
+    {
+      "check": "year5.status",
+      "status": "PASS",
+      "detail": {
+        "actual": "CALCULATED",
+        "expected": "CALCULATED"
+      }
+    },
+    {
+      "check": "year5.term.mandatory_paid",
+      "status": "PASS",
+      "detail": {
+        "actual": "2.40",
+        "expected": "2.40",
+        "tolerance": "1E-20"
+      }
+    },
+    {
+      "check": "year5.term.sweep_priority_cap",
+      "status": "PASS",
+      "detail": {
+        "actual": "3.7492200000",
+        "expected": "3.7492200000",
+        "tolerance": "1E-20"
+      }
+    },
+    {
+      "check": "year5.term.roll_forward",
+      "status": "PASS",
+      "detail": {
+        "actual": "22.3585800000",
+        "expected": "22.3585800000",
+        "tolerance": "1E-20"
+      }
+    },
+    {
+      "check": "year5.term.capacity",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "year5.repayment_sum",
+      "status": "PASS",
+      "detail": {
+        "actual": "6.1492200000",
+        "expected": "6.1492200000",
+        "tolerance": "1E-20"
+      }
+    },
+    {
+      "check": "year5.cash_roll",
+      "status": "PASS",
+      "detail": {
+        "actual": "4.0000000000",
+        "expected": "4.0000000000",
+        "tolerance": "1E-20"
+      }
+    },
+    {
+      "check": "year5.debt_sum",
+      "status": "PASS",
+      "detail": {
+        "actual": "22.3585800000",
+        "expected": "22.3585800000",
+        "tolerance": "1E-20"
+      }
+    },
+    {
+      "check": "year5.net_debt",
+      "status": "PASS",
+      "detail": {
+        "actual": "18.3585800000",
+        "expected": "18.3585800000",
+        "tolerance": "1E-20"
+      }
+    },
+    {
+      "check": "year5.net_leverage",
+      "status": "PASS",
+      "detail": {
+        "actual": "1.31132714285714285714285714285714285714285714285714285714286",
+        "expected": "1.31132714285714285714285714285714285714285714285714285714286",
+        "tolerance": "1E-20"
+      }
+    },
+    {
+      "check": "year5.minimum_cash",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "funding_status",
+      "status": "PASS",
+      "detail": {
+        "actual": "FUNDED",
+        "expected": "FUNDED"
+      }
+    },
+    {
+      "check": "first_funding_gap",
+      "status": "PASS",
+      "detail": {
+        "actual": null,
+        "expected": null
+      }
+    },
+    {
+      "check": "financial_status",
+      "status": "PASS",
+      "detail": {
+        "actual": "CALCULATED",
+        "expected": "CALCULATED"
+      }
+    },
+    {
+      "check": "covenant_screens",
+      "status": "PASS",
+      "detail": {
+        "actual": [],
+        "expected": []
+      }
+    },
+    {
+      "check": "covenant_status",
+      "status": "PASS",
+      "detail": {
+        "actual": "NOT_MODELED",
+        "expected": "NOT_MODELED"
+      }
+    },
+    {
+      "check": "closing_debt_claim_conservation",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "closing_proceeds_conservation",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "finite_IRR_domain",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "independent_IRR_NPV",
+      "status": "PASS",
+      "detail": {
+        "actual": "-3E-58",
+        "expected": "0",
+        "tolerance": "1E-20"
+      }
+    },
+    {
+      "check": "closing_ledger_fields",
+      "status": "PASS",
+      "detail": {
+        "actual": [
+          "authority",
+          "balance_basis",
+          "closing_cash_shortfall",
+          "closing_pool",
+          "convention",
+          "debt_paid_at_closing",
+          "eligible_tranche_ids",
+          "equity_available",
+          "exit_costs",
+          "exit_ev",
+          "pre_exit_cash",
+          "pre_exit_debt",
+          "raw_exit_equity",
+          "settlement_shortfall",
+          "status",
+          "timing_status",
+          "tranches",
+          "unpaid_debt"
+        ],
+        "expected": [
+          "authority",
+          "balance_basis",
+          "closing_cash_shortfall",
+          "closing_pool",
+          "convention",
+          "debt_paid_at_closing",
+          "eligible_tranche_ids",
+          "equity_available",
+          "exit_costs",
+          "exit_ev",
+          "pre_exit_cash",
+          "pre_exit_debt",
+          "raw_exit_equity",
+          "settlement_shortfall",
+          "status",
+          "timing_status",
+          "tranches",
+          "unpaid_debt"
+        ]
+      }
+    },
+    {
+      "check": "closing.convention",
+      "status": "PASS",
+      "detail": {
+        "actual": "SETTLEMENT_AT_EXIT_CLOSING",
+        "expected": "SETTLEMENT_AT_EXIT_CLOSING"
+      }
+    },
+    {
+      "check": "closing.timing_status",
+      "status": "PASS",
+      "detail": {
+        "actual": "APPROVED_HYPOTHETICAL",
+        "expected": "APPROVED_HYPOTHETICAL"
+      }
+    },
+    {
+      "check": "closing.authority",
+      "status": "PASS",
+      "detail": {
+        "actual": "Public fictional demonstration only; legal timing unverified",
+        "expected": "Public fictional demonstration only; legal timing unverified"
+      }
+    },
+    {
+      "check": "closing.eligible_tranche_ids",
+      "status": "PASS",
+      "detail": {
+        "actual": [
+          "term"
+        ],
+        "expected": [
+          "term"
+        ]
+      }
+    },
+    {
+      "check": "closing.status",
+      "status": "PASS",
+      "detail": {
+        "actual": "CALCULATED_CONDITIONAL",
+        "expected": "CALCULATED_CONDITIONAL"
+      }
+    },
+    {
+      "check": "closing.balance_basis",
+      "status": "PASS",
+      "detail": {
+        "actual": "AFTER_OPERATING_PAYMENTS_BEFORE_EXIT_CLOSING",
+        "expected": "AFTER_OPERATING_PAYMENTS_BEFORE_EXIT_CLOSING"
+      }
+    },
+    {
+      "check": "closing.exit_ev",
+      "status": "PASS",
+      "detail": {
+        "actual": "70",
+        "expected": "70",
+        "tolerance": "1E-20"
+      }
+    },
+    {
+      "check": "closing.pre_exit_debt",
+      "status": "PASS",
+      "detail": {
+        "actual": "22.3585800000",
+        "expected": "22.3585800000",
+        "tolerance": "1E-20"
+      }
+    },
+    {
+      "check": "closing.pre_exit_cash",
+      "status": "PASS",
+      "detail": {
+        "actual": "4.0000000000",
+        "expected": "4.0000000000",
+        "tolerance": "1E-20"
+      }
+    },
+    {
+      "check": "closing.exit_costs",
+      "status": "PASS",
+      "detail": {
+        "actual": "2",
+        "expected": "2",
+        "tolerance": "1E-20"
+      }
+    },
+    {
+      "check": "closing.closing_pool",
+      "status": "PASS",
+      "detail": {
+        "actual": "72.0000000000",
+        "expected": "72.0000000000",
+        "tolerance": "1E-20"
+      }
+    },
+    {
+      "check": "closing.raw_exit_equity",
+      "status": "PASS",
+      "detail": {
+        "actual": "49.6414200000",
+        "expected": "49.6414200000",
+        "tolerance": "1E-20"
+      }
+    },
+    {
+      "check": "closing.debt_paid_at_closing",
+      "status": "PASS",
+      "detail": {
+        "actual": "22.3585800000",
+        "expected": "22.3585800000",
+        "tolerance": "1E-20"
+      }
+    },
+    {
+      "check": "closing.unpaid_debt",
+      "status": "PASS",
+      "detail": {
+        "actual": "0E-10",
+        "expected": "0E-10",
+        "tolerance": "1E-20"
+      }
+    },
+    {
+      "check": "closing.closing_cash_shortfall",
+      "status": "PASS",
+      "detail": {
+        "actual": "0",
+        "expected": "0",
+        "tolerance": "1E-20"
+      }
+    },
+    {
+      "check": "closing.settlement_shortfall",
+      "status": "PASS",
+      "detail": {
+        "actual": "0",
+        "expected": "0",
+        "tolerance": "1E-20"
+      }
+    },
+    {
+      "check": "closing.equity_available",
+      "status": "PASS",
+      "detail": {
+        "actual": "49.6414200000",
+        "expected": "49.6414200000",
+        "tolerance": "1E-20"
+      }
+    },
+    {
+      "check": "closing.tranches",
+      "status": "PASS",
+      "detail": {
+        "actual": [
+          {
+            "id": "term",
+            "pre_exit_debt": "22.3585800000",
+            "paid_at_closing": "22.3585800000",
+            "unpaid_at_closing": "0E-10"
+          }
+        ],
+        "expected": [
+          {
+            "id": "term",
+            "pre_exit_debt": "22.3585800000",
+            "paid_at_closing": "22.3585800000",
+            "unpaid_at_closing": "0E-10"
+          }
+        ]
+      }
+    },
+    {
+      "check": "return_fields",
+      "status": "PASS",
+      "detail": {
+        "actual": [
+          "exit_equity",
+          "exit_ev",
+          "holding_years",
+          "irr",
+          "moic",
+          "sponsor_proceeds"
+        ],
+        "expected": [
+          "exit_equity",
+          "exit_ev",
+          "holding_years",
+          "irr",
+          "moic",
+          "sponsor_proceeds"
+        ]
+      }
+    },
+    {
+      "check": "returns.exit_ev",
+      "status": "PASS",
+      "detail": {
+        "actual": "70",
+        "expected": "70",
+        "tolerance": "1E-20"
+      }
+    },
+    {
+      "check": "returns.exit_equity",
+      "status": "PASS",
+      "detail": {
+        "actual": "49.6414200000",
+        "expected": "49.6414200000",
+        "tolerance": "1E-20"
+      }
+    },
+    {
+      "check": "returns.sponsor_proceeds",
+      "status": "PASS",
+      "detail": {
+        "actual": "49.6414200000",
+        "expected": "49.6414200000",
+        "tolerance": "1E-20"
+      }
+    },
+    {
+      "check": "returns.moic",
+      "status": "PASS",
+      "detail": {
+        "actual": "1.2410355000",
+        "expected": "1.2410355000",
+        "tolerance": "1E-20"
+      }
+    },
+    {
+      "check": "returns.irr",
+      "status": "PASS",
+      "detail": {
+        "actual": "0.04413544992814221693540427818697071595747156419726616391857",
+        "expected": "0.04413544992814221693540427818697071595747156419726616391857",
+        "tolerance": "1E-20"
+      }
+    },
+    {
+      "check": "returns.holding_years",
+      "status": "PASS",
+      "detail": {
+        "actual": "5",
+        "expected": "5",
+        "tolerance": "1E-20"
+      }
+    },
+    {
+      "check": "returns_status",
+      "status": "PASS",
+      "detail": {
+        "actual": "CALCULATED_GROSS",
+        "expected": "CALCULATED_GROSS"
+      }
+    },
+    {
+      "check": "cash_flows",
+      "status": "PASS",
+      "detail": {
+        "actual": [
+          {
+            "period": 0,
+            "date": null,
+            "amount": "-40"
+          },
+          {
+            "period": 5,
+            "date": null,
+            "amount": "49.6414200000"
+          }
+        ],
+        "expected": [
+          {
+            "period": 0,
+            "date": null,
+            "amount": "-40"
+          },
+          {
+            "period": 5,
+            "date": null,
+            "amount": "49.6414200000"
+          }
+        ]
+      }
+    },
+    {
+      "check": "publication_eligibility",
+      "status": "PASS",
+      "detail": {
+        "actual": true,
+        "expected": true
+      }
+    },
+    {
+      "check": "aggregate_status",
+      "status": "PASS",
+      "detail": {
+        "actual": "CALCULATED",
+        "expected": "CALCULATED"
+      }
+    },
+    {
+      "check": "blocked_reason_evidence",
+      "status": "PASS",
+      "detail": ""
+    }
+  ],
+  "scope": "GENERAL_ANNUAL_CONDITIONAL_CALCULATION_VERIFICATION",
+  "model_version": 3,
+  "resolved_inputs": {
+    "analysis_type": "general-lbo-v1",
+    "model_version": 3,
+    "holding_periods": 5,
+    "currency": "USD",
+    "units": "millions",
+    "authority": "Fictional public teaching example; not a financing commitment",
+    "assumptions": [
+      "Invented teaching inputs; no company or transaction data",
+      "Annual beginning-debt interest and period-end repayment",
+      "Concurrent terminal debt settlement is hypothetical",
+      "No interim sponsor distributions or new contributions"
+    ],
+    "operating_context": "FICTIONAL_TEACHING_EXAMPLE",
+    "ebitda_definition": "Supplied annual earnings before depreciation, cash interest and tax",
+    "time_basis": "SYNTHETIC_ANNUAL",
+    "dates": null,
+    "transaction": {
+      "entry_ev": "80",
+      "existing_debt": "8",
+      "existing_cash": "2",
+      "entry_fees": "4",
+      "opening_cash": "4",
+      "minimum_cash": "4",
+      "other_equity": "0",
+      "sponsor_exit_ownership": "1"
+    },
+    "opening_nwc": "6",
+    "annual": [
+      {
+        "ebitda": "14",
+        "da": "2",
+        "cash_adjustments": "0",
+        "capex": "3",
+        "ending_nwc": "6",
+        "cash_tax": "2",
+        "tax_rate": null
+      },
+      {
+        "ebitda": "14",
+        "da": "2",
+        "cash_adjustments": "0",
+        "capex": "3",
+        "ending_nwc": "6",
+        "cash_tax": "2",
+        "tax_rate": null
+      },
+      {
+        "ebitda": "14",
+        "da": "2",
+        "cash_adjustments": "0",
+        "capex": "3",
+        "ending_nwc": "6",
+        "cash_tax": "2",
+        "tax_rate": null
+      },
+      {
+        "ebitda": "14",
+        "da": "2",
+        "cash_adjustments": "0",
+        "capex": "3",
+        "ending_nwc": "6",
+        "cash_tax": "2",
+        "tax_rate": null
+      },
+      {
+        "ebitda": "14",
+        "da": "2",
+        "cash_adjustments": "0",
+        "capex": "3",
+        "ending_nwc": "6",
+        "cash_tax": "2",
+        "tax_rate": null
+      }
+    ],
+    "tax_method": "PROVIDED",
+    "tranches": [
+      {
+        "id": "term",
+        "kind": "TERM",
+        "initial_balance": "48",
+        "limit": "48",
+        "rates": [
+          "0.10",
+          "0.10",
+          "0.10",
+          "0.10",
+          "0.10"
+        ],
+        "amortization_rate": "0.05",
+        "priority": 1,
+        "maturity_period": 5
+      }
+    ],
+    "sweep_fraction": "1",
+    "covenant_policy": "NOT_MODELED",
+    "covenants": [],
+    "exit": {
+      "multiple": "5",
+      "costs": "2"
+    },
+    "terminal_settlement": {
+      "convention": "SETTLEMENT_AT_EXIT_CLOSING",
+      "timing_status": "APPROVED_HYPOTHETICAL",
+      "authority": "Public fictional demonstration only; legal timing unverified",
+      "eligible_tranche_ids": [
+        "term"
+      ]
+    }
+  },
+  "authority_files": {
+    "inputs": {
+      "path": "examples/five_year.json",
+      "sha256": "f00a66011b3e3be2c0bc0eccb0374f8297f21d5de80c7d55b6e8957691e7bfab"
+    }
+  },
+  "historical_backups": [],
+  "stale_validated_publication_removed": false,
+  "diagnostic_model_status": "DIAGNOSTIC_UNVALIDATED",
+  "validated_model_published": true,
+  "implementation": {
+    "pe_lbo\\core.py": "bf815c70c24313f81693acffd578346d770f77ff52a20e816799eb4e3e0fbee7",
+    "pe_lbo\\verification.py": "2c8e3f00fc4442ea8de2a66832c42c80e1e87e1f196b1dd6efc490f7f60aa67d",
+    "pe_lbo\\runner.py": "a38ea8f2840ea775860fb16ed45759a854bba550cc485a757a7675a4526ca17b"
+  }
+}

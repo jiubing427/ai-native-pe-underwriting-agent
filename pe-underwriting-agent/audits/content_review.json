@@ -1,0 +1,182 @@
+{
+  "status": "PASS",
+  "files_reviewed": [
+    {
+      "file": ".gitignore",
+      "content_review": "PASS: expected code, invented teaching data, governance or export evidence only",
+      "metadata_review": "UTF-8 plain text; no binary/document author metadata; no symlink",
+      "sha256": "64206f23ca8e8c6e80257c942b7bffb037701832a22163987edf7403442561c7"
+    },
+    {
+      "file": "AGENTS.md",
+      "content_review": "PASS: expected code, invented teaching data, governance or export evidence only",
+      "metadata_review": "UTF-8 plain text; no binary/document author metadata; no symlink",
+      "sha256": "b51b7b488bb23431a0a5c3ad6b814cca93af99419612b04eb7c6e7939c90dd6a"
+    },
+    {
+      "file": "Dependencies.md",
+      "content_review": "PASS: expected code, invented teaching data, governance or export evidence only",
+      "metadata_review": "UTF-8 plain text; no binary/document author metadata; no symlink",
+      "sha256": "a9f2ec316d0d6923d73a3714a6c4c78183abe39cdf92d5909a8e745988f98614"
+    },
+    {
+      "file": "Extraction_Manifest.json",
+      "content_review": "PASS: expected code, invented teaching data, governance or export evidence only",
+      "metadata_review": "UTF-8 plain text; no binary/document author metadata; no symlink",
+      "sha256": "687bf00b71179b71aaff4f5f431e992a24cfa9acc9aabe94404dbdb1bfd6e8bf"
+    },
+    {
+      "file": "Numerical_Parity_Report.md",
+      "content_review": "PASS: expected code, invented teaching data, governance or export evidence only",
+      "metadata_review": "UTF-8 plain text; no binary/document author metadata; no symlink",
+      "sha256": "e905b3e5bbd5a949bf07a066ebe1508547d977d92da5f6ea8238d5b67fe96e87"
+    },
+    {
+      "file": "Public_Architecture.md",
+      "content_review": "PASS: expected code, invented teaching data, governance or export evidence only",
+      "metadata_review": "UTF-8 plain text; no binary/document author metadata; no symlink",
+      "sha256": "a378abac8651ef749ffc8526e3594d540890ef5e7f1971c6362d8c8704bdb334"
+    },
+    {
+      "file": "README.md",
+      "content_review": "PASS: expected code, invented teaching data, governance or export evidence only",
+      "metadata_review": "UTF-8 plain text; no binary/document author metadata; no symlink",
+      "sha256": "34b5421a0864328e1f3295c06bd5f6e72e71b3d867bae392c7496ff46eb7d35e"
+    },
+    {
+      "file": "Reproduction_Test_Report.md",
+      "content_review": "PASS: expected code, invented teaching data, governance or export evidence only",
+      "metadata_review": "UTF-8 plain text; no binary/document author metadata; no symlink",
+      "sha256": "29a3c9fb706151753bc57b05615edb86c5645c165974dc3f83a3b7e777a0bb90"
+    },
+    {
+      "file": "requirements.txt",
+      "content_review": "PASS: expected code, invented teaching data, governance or export evidence only",
+      "metadata_review": "UTF-8 plain text; no binary/document author metadata; no symlink",
+      "sha256": "f0e8fa858235037d26a16ba365fec7c7e4d00f29e2bd871cc68c1926e21ddbe5"
+    },
+    {
+      "file": "RIGHTS_REVIEW.md",
+      "content_review": "PASS: expected code, invented teaching data, governance or export evidence only",
+      "metadata_review": "UTF-8 plain text; no binary/document author metadata; no symlink",
+      "sha256": "7a59e32dde3e697d9ee5398e41babf828e13f725128d4eade52331c2b66b68b7"
+    },
+    {
+      "file": "ROUTER.md",
+      "content_review": "PASS: expected code, invented teaching data, governance or export evidence only",
+      "metadata_review": "UTF-8 plain text; no binary/document author metadata; no symlink",
+      "sha256": "0b77aa8bb0b560448e0856914194af345f075154a1f356316205975c39282b65"
+    },
+    {
+      "file": "audits/five_year_validation.json",
+      "content_review": "PASS: expected code, invented teaching data, governance or export evidence only",
+      "metadata_review": "UTF-8 plain text; no binary/document author metadata; no symlink",
+      "sha256": "82771e3e2c62738a8f9568d0da89f43bc83787650e3dc6a05a2a768e27b4c80c"
+    },
+    {
+      "file": "audits/reproduction_evidence.json",
+      "content_review": "PASS: expected code, invented teaching data, governance or export evidence only",
+      "metadata_review": "UTF-8 plain text; no binary/document author metadata; no symlink",
+      "sha256": "01374dd62d0154944e7d02ee9ec1b944174386b772139e75e9fc2b7e93af59e5"
+    },
+    {
+      "file": "audits/three_year_validation.json",
+      "content_review": "PASS: expected code, invented teaching data, governance or export evidence only",
+      "metadata_review": "UTF-8 plain text; no binary/document author metadata; no symlink",
+      "sha256": "d4b6768a101b0e1c0231be6b768c2bcc8046b8187bff51140562f8d098330082"
+    },
+    {
+      "file": "examples/five_year.json",
+      "content_review": "PASS: expected code, invented teaching data, governance or export evidence only",
+      "metadata_review": "UTF-8 plain text; no binary/document author metadata; no symlink",
+      "sha256": "f00a66011b3e3be2c0bc0eccb0374f8297f21d5de80c7d55b6e8957691e7bfab"
+    },
+    {
+      "file": "examples/three_year.json",
+      "content_review": "PASS: expected code, invented teaching data, governance or export evidence only",
+      "metadata_review": "UTF-8 plain text; no binary/document author metadata; no symlink",
+      "sha256": "2bf62b17f4f2ca954d2d1a18b04ca7de756c3be4adbd3cf3691408961264be63"
+    },
+    {
+      "file": "pe_lbo/core.py",
+      "content_review": "PASS: expected code, invented teaching data, governance or export evidence only",
+      "metadata_review": "UTF-8 plain text; no binary/document author metadata; no symlink",
+      "sha256": "bf815c70c24313f81693acffd578346d770f77ff52a20e816799eb4e3e0fbee7"
+    },
+    {
+      "file": "pe_lbo/runner.py",
+      "content_review": "PASS: expected code, invented teaching data, governance or export evidence only",
+      "metadata_review": "UTF-8 plain text; no binary/document author metadata; no symlink",
+      "sha256": "a38ea8f2840ea775860fb16ed45759a854bba550cc485a757a7675a4526ca17b"
+    },
+    {
+      "file": "pe_lbo/verification.py",
+      "content_review": "PASS: expected code, invented teaching data, governance or export evidence only",
+      "metadata_review": "UTF-8 plain text; no binary/document author metadata; no symlink",
+      "sha256": "2c8e3f00fc4442ea8de2a66832c42c80e1e87e1f196b1dd6efc490f7f60aa67d"
+    },
+    {
+      "file": "pe_lbo/__init__.py",
+      "content_review": "PASS: expected code, invented teaching data, governance or export evidence only",
+      "metadata_review": "UTF-8 plain text; no binary/document author metadata; no symlink",
+      "sha256": "7a4aeb08c90450f749ee0bde49932597b03d946f777ab1a2336fb739ead7d824"
+    },
+    {
+      "file": "pe_lbo/__main__.py",
+      "content_review": "PASS: expected code, invented teaching data, governance or export evidence only",
+      "metadata_review": "UTF-8 plain text; no binary/document author metadata; no symlink",
+      "sha256": "8fda124942c1535a5de3d48057be3524a626b1f648786b7b6c0ec5fcc2aa1fec"
+    },
+    {
+      "file": "tests/build_evidence.json",
+      "content_review": "PASS: expected code, invented teaching data, governance or export evidence only",
+      "metadata_review": "UTF-8 plain text; no binary/document author metadata; no symlink",
+      "sha256": "49380deb45d13fe716c0544745ef24f98b607e8e8eb2e122f7d4bef7e48aab52"
+    },
+    {
+      "file": "tests/expectation_freeze.json",
+      "content_review": "PASS: expected code, invented teaching data, governance or export evidence only",
+      "metadata_review": "UTF-8 plain text; no binary/document author metadata; no symlink",
+      "sha256": "0b1d16fc201a67c7d4031ca1520ac53c632b3dfde5d651112f874a51bad21fe2"
+    },
+    {
+      "file": "tests/expected_results.json",
+      "content_review": "PASS: expected code, invented teaching data, governance or export evidence only",
+      "metadata_review": "UTF-8 plain text; no binary/document author metadata; no symlink",
+      "sha256": "a719cd3532ae808d65e18665eed732ff81d930df79d0ea107c200c8b7857366a"
+    },
+    {
+      "file": "tests/Independent_Derivation.md",
+      "content_review": "PASS: expected code, invented teaching data, governance or export evidence only",
+      "metadata_review": "UTF-8 plain text; no binary/document author metadata; no symlink",
+      "sha256": "8f24875764acef5c4f8a83f31c6cc5cc09961eb5fb89fcf9e03dfe666f420ad6"
+    },
+    {
+      "file": "tests/parity_evidence.json",
+      "content_review": "PASS: expected code, invented teaching data, governance or export evidence only",
+      "metadata_review": "UTF-8 plain text; no binary/document author metadata; no symlink",
+      "sha256": "55b7d4650f16de64d0abb1f9752c240f2e0333ca860d588959d5f9e4995a4b98"
+    },
+    {
+      "file": "tests/test_public.py",
+      "content_review": "PASS: expected code, invented teaching data, governance or export evidence only",
+      "metadata_review": "UTF-8 plain text; no binary/document author metadata; no symlink",
+      "sha256": "ba50ee5a825f88228bc685fe90bc93489061ffe16ef06290c2ac3d69fe6cdc4c"
+    },
+    {
+      "file": "tests/__init__.py",
+      "content_review": "PASS: expected code, invented teaching data, governance or export evidence only",
+      "metadata_review": "UTF-8 plain text; no binary/document author metadata; no symlink",
+      "sha256": "4bcbfc9c1cb174f9938671e9eed81cc62250b23ee0c1fa0c3249da14b35c2851"
+    },
+    {
+      "file": ".claude/skills/operating-model/SKILL.md",
+      "content_review": "PASS: expected code, invented teaching data, governance or export evidence only",
+      "metadata_review": "UTF-8 plain text; no binary/document author metadata; no symlink",
+      "sha256": "14ea783be97e7cca726728643146d1cbb9ebac2b191c29dfaec2ed6582b33fa2"
+    }
+  ],
+  "pattern_hits": [],
+  "scope": "Complete files and text metadata inspected; no excluded source/deal documents copied",
+  "limitations": "Not a legal title opinion or a guarantee against unknown secrets"
+}

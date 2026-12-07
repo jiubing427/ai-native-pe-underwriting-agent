@@ -1,0 +1,111 @@
+{
+  "status": "PASS",
+  "runtime": "3.14.7",
+  "platform": "win32",
+  "runs": [
+    {
+      "label": "local_public_tests",
+      "exit_code": 0,
+      "stdout": "PASS: validated publication=True\nBLOCKED: validated publication=False\nPASS: validated publication=True\nFAIL: validated publication=False\n",
+      "stderr": "test_before_exit_can_pass (test_public.PublicAcceptance.test_before_exit_can_pass) ... ok\ntest_controlled_publication_and_stale_removal (test_public.PublicAcceptance.test_controlled_publication_and_stale_removal) ... ok\ntest_corruption (test_public.PublicAcceptance.test_corruption) ... ok\ntest_independent_examples (test_public.PublicAcceptance.test_independent_examples) ... ok\ntest_invalid_input (test_public.PublicAcceptance.test_invalid_input) ... ok\ntest_multiple_tranches (test_public.PublicAcceptance.test_multiple_tranches) ... ok\ntest_negative_states (test_public.PublicAcceptance.test_negative_states) ... ok\ntest_reject_external_paths (test_public.PublicAcceptance.test_reject_external_paths) ... ok\ntest_runner_rejects_inconsistent_components (test_public.PublicAcceptance.test_runner_rejects_inconsistent_components) ... ok\n\n----------------------------------------------------------------------\nRan 9 tests in 0.213s\n\nOK\n",
+      "isolated_interpreter": true,
+      "site_disabled": true
+    },
+    {
+      "label": "local_three_year",
+      "exit_code": 0,
+      "stdout": "PASS: validated publication=True\n",
+      "stderr": "",
+      "isolated_interpreter": true,
+      "site_disabled": true
+    },
+    {
+      "label": "local_five_year",
+      "exit_code": 0,
+      "stdout": "PASS: validated publication=True\n",
+      "stderr": "",
+      "isolated_interpreter": true,
+      "site_disabled": true
+    },
+    {
+      "label": "private_access_denied",
+      "exit_code": 0,
+      "stdout": "PASS: private project access denied\n",
+      "stderr": "",
+      "isolated_interpreter": true,
+      "site_disabled": true
+    },
+    {
+      "label": "isolated_public_tests",
+      "exit_code": 0,
+      "stdout": "PASS: validated publication=True\nBLOCKED: validated publication=False\nPASS: validated publication=True\nFAIL: validated publication=False\n",
+      "stderr": "test_before_exit_can_pass (test_public.PublicAcceptance.test_before_exit_can_pass) ... ok\ntest_controlled_publication_and_stale_removal (test_public.PublicAcceptance.test_controlled_publication_and_stale_removal) ... ok\ntest_corruption (test_public.PublicAcceptance.test_corruption) ... ok\ntest_independent_examples (test_public.PublicAcceptance.test_independent_examples) ... ok\ntest_invalid_input (test_public.PublicAcceptance.test_invalid_input) ... ok\ntest_multiple_tranches (test_public.PublicAcceptance.test_multiple_tranches) ... ok\ntest_negative_states (test_public.PublicAcceptance.test_negative_states) ... ok\ntest_reject_external_paths (test_public.PublicAcceptance.test_reject_external_paths) ... ok\ntest_runner_rejects_inconsistent_components (test_public.PublicAcceptance.test_runner_rejects_inconsistent_components) ... ok\n\n----------------------------------------------------------------------\nRan 9 tests in 0.302s\n\nOK\n",
+      "isolated_interpreter": true,
+      "site_disabled": true
+    },
+    {
+      "label": "isolated_three_year",
+      "exit_code": 0,
+      "stdout": "PASS: validated publication=True\n",
+      "stderr": "",
+      "isolated_interpreter": true,
+      "site_disabled": true
+    },
+    {
+      "label": "isolated_five_year",
+      "exit_code": 0,
+      "stdout": "PASS: validated publication=True\n",
+      "stderr": "",
+      "isolated_interpreter": true,
+      "site_disabled": true
+    },
+    {
+      "label": "isolated_import_origins",
+      "exit_code": 0,
+      "stdout": "PASS: public package plus interpreter modules only; no private or site-package imports\n",
+      "stderr": "",
+      "isolated_interpreter": true,
+      "site_disabled": true
+    }
+  ],
+  "examples": [
+    {
+      "example": "three_year",
+      "status": "PASS",
+      "checks": 159,
+      "funding_status": "FUNDED",
+      "publication_eligible": true,
+      "returns": {
+        "exit_ev": "90",
+        "exit_equity": "71.142000",
+        "sponsor_proceeds": "71.142000",
+        "moic": "1.778550",
+        "irr": "0.21158910577683043132533015186524551354426111257698014381841",
+        "holding_years": "3"
+      },
+      "exact_clean_copy_result_match": true,
+      "generated_validation_sha256": "d4b6768a101b0e1c0231be6b768c2bcc8046b8187bff51140562f8d098330082"
+    },
+    {
+      "example": "five_year",
+      "status": "PASS",
+      "checks": 225,
+      "funding_status": "FUNDED",
+      "publication_eligible": true,
+      "returns": {
+        "exit_ev": "70",
+        "exit_equity": "49.6414200000",
+        "sponsor_proceeds": "49.6414200000",
+        "moic": "1.2410355000",
+        "irr": "0.04413544992814221693540427818697071595747156419726616391857",
+        "holding_years": "5"
+      },
+      "exact_clean_copy_result_match": true,
+      "generated_validation_sha256": "82771e3e2c62738a8f9568d0da89f43bc83787650e3dc6a05a2a768e27b4c80c"
+    }
+  ],
+  "private_project_read_fence_proved": true,
+  "network_access_disabled_in_clean_test": true,
+  "OS_level_sandbox_claimed": false,
+  "third_party_packages_required": false
+}

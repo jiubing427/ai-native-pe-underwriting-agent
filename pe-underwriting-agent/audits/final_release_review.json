@@ -1,0 +1,565 @@
+{
+  "status": "TECHNICALLY_READY_OWNER_RIGHTS_AND_LICENSE_APPROVAL_PENDING",
+  "utc": "2026-12-07T19:08:59.578145+00:00",
+  "release_clearance": "Owner-reported conditional clearance; actual upload requires separate approval",
+  "changed_existing_files": [
+    ".gitignore",
+    "Dependencies.md",
+    "Public_Architecture.md",
+    "Public_Release_Checklist.md",
+    "README.md",
+    "RIGHTS_REVIEW.md",
+    "Reproduction_Test_Report.md",
+    "Sanitization_Audit.md",
+    "audits/export_manifest.json"
+  ],
+  "new_public_files": [
+    "Final_Public_Release_Review.md",
+    "audits/final_release_review.json"
+  ],
+  "verified_backup": "audits/.local/before-final-review-20261207-190716-420598",
+  "backup_hashes_verified": true,
+  "protected_file_hashes": {
+    "AGENTS.md": "b51b7b488bb23431a0a5c3ad6b814cca93af99419612b04eb7c6e7939c90dd6a",
+    "Extraction_Manifest.json": "687bf00b71179b71aaff4f5f431e992a24cfa9acc9aabe94404dbdb1bfd6e8bf",
+    "requirements.txt": "f0e8fa858235037d26a16ba365fec7c7e4d00f29e2bd871cc68c1926e21ddbe5",
+    "ROUTER.md": "0b77aa8bb0b560448e0856914194af345f075154a1f356316205975c39282b65",
+    "examples/five_year.json": "f00a66011b3e3be2c0bc0eccb0374f8297f21d5de80c7d55b6e8957691e7bfab",
+    "examples/three_year.json": "2bf62b17f4f2ca954d2d1a18b04ca7de756c3be4adbd3cf3691408961264be63",
+    "pe_lbo/core.py": "bf815c70c24313f81693acffd578346d770f77ff52a20e816799eb4e3e0fbee7",
+    "pe_lbo/runner.py": "a38ea8f2840ea775860fb16ed45759a854bba550cc485a757a7675a4526ca17b",
+    "pe_lbo/verification.py": "2c8e3f00fc4442ea8de2a66832c42c80e1e87e1f196b1dd6efc490f7f60aa67d",
+    "pe_lbo/__init__.py": "7a4aeb08c90450f749ee0bde49932597b03d946f777ab1a2336fb739ead7d824",
+    "pe_lbo/__main__.py": "8fda124942c1535a5de3d48057be3524a626b1f648786b7b6c0ec5fcc2aa1fec",
+    "tests/build_evidence.json": "49380deb45d13fe716c0544745ef24f98b607e8e8eb2e122f7d4bef7e48aab52",
+    "tests/expectation_freeze.json": "0b1d16fc201a67c7d4031ca1520ac53c632b3dfde5d651112f874a51bad21fe2",
+    "tests/expected_results.json": "a719cd3532ae808d65e18665eed732ff81d930df79d0ea107c200c8b7857366a",
+    "tests/Independent_Derivation.md": "8f24875764acef5c4f8a83f31c6cc5cc09961eb5fb89fcf9e03dfe666f420ad6",
+    "tests/parity_evidence.json": "55b7d4650f16de64d0abb1f9752c240f2e0333ca860d588959d5f9e4995a4b98",
+    "tests/test_public.py": "ba50ee5a825f88228bc685fe90bc93489061ffe16ef06290c2ac3d69fe6cdc4c",
+    "tests/__init__.py": "4bcbfc9c1cb174f9938671e9eed81cc62250b23ee0c1fa0c3249da14b35c2851",
+    ".claude/skills/operating-model/SKILL.md": "14ea783be97e7cca726728643146d1cbb9ebac2b191c29dfaec2ed6582b33fa2"
+  },
+  "financial_logic_gates_and_expectations_unchanged": true,
+  "runtime": "3.14.7",
+  "runs": [
+    {
+      "name": "public_tests",
+      "command": "python -B -m unittest discover -s tests -v",
+      "exit_code": 0,
+      "stdout": "PASS: validated publication=True\nBLOCKED: validated publication=False\nPASS: validated publication=True\nFAIL: validated publication=False\n",
+      "stderr": "test_before_exit_can_pass (test_public.PublicAcceptance.test_before_exit_can_pass) ... ok\ntest_controlled_publication_and_stale_removal (test_public.PublicAcceptance.test_controlled_publication_and_stale_removal) ... ok\ntest_corruption (test_public.PublicAcceptance.test_corruption) ... ok\ntest_independent_examples (test_public.PublicAcceptance.test_independent_examples) ... ok\ntest_invalid_input (test_public.PublicAcceptance.test_invalid_input) ... ok\ntest_multiple_tranches (test_public.PublicAcceptance.test_multiple_tranches) ... ok\ntest_negative_states (test_public.PublicAcceptance.test_negative_states) ... ok\ntest_reject_external_paths (test_public.PublicAcceptance.test_reject_external_paths) ... ok\ntest_runner_rejects_inconsistent_components (test_public.PublicAcceptance.test_runner_rejects_inconsistent_components) ... ok\n\n----------------------------------------------------------------------\nRan 9 tests in 0.326s\n\nOK\n"
+    },
+    {
+      "name": "three_year",
+      "command": "python -B -m pe_lbo --inputs examples/three_year.json --output-dir output/generalized-lbo/final-review-three_year",
+      "exit_code": 0,
+      "stdout": "PASS: validated publication=True\n",
+      "stderr": ""
+    },
+    {
+      "name": "five_year",
+      "command": "python -B -m pe_lbo --inputs examples/five_year.json --output-dir output/generalized-lbo/final-review-five_year",
+      "exit_code": 0,
+      "stdout": "PASS: validated publication=True\n",
+      "stderr": ""
+    }
+  ],
+  "demo_results": [
+    {
+      "example": "three_year",
+      "status": "PASS",
+      "check_count": 159,
+      "funding_status": "FUNDED",
+      "publication_eligible": true,
+      "investment_approval": false,
+      "returns": {
+        "exit_ev": "90",
+        "exit_equity": "71.142000",
+        "sponsor_proceeds": "71.142000",
+        "moic": "1.778550",
+        "irr": "0.21158910577683043132533015186524551354426111257698014381841",
+        "holding_years": "3"
+      },
+      "validation_sha256": "b77278fa2348af5755e81760407e2610a2ada96ea96ef04e47d0518624fe171c"
+    },
+    {
+      "example": "five_year",
+      "status": "PASS",
+      "check_count": 225,
+      "funding_status": "FUNDED",
+      "publication_eligible": true,
+      "investment_approval": false,
+      "returns": {
+        "exit_ev": "70",
+        "exit_equity": "49.6414200000",
+        "sponsor_proceeds": "49.6414200000",
+        "moic": "1.2410355000",
+        "irr": "0.04413544992814221693540427818697071595747156419726616391857",
+        "holding_years": "5"
+      },
+      "validation_sha256": "20d6ae36b029d18fa8165e7be173c2abbdda266e91060b4997368fb093b27611"
+    }
+  ],
+  "test_methods": 9,
+  "source_imports": {
+    "pe_lbo/core.py": [
+      "datetime",
+      "decimal"
+    ],
+    "pe_lbo/runner.py": [
+      "argparse",
+      "datetime",
+      "hashlib",
+      "json",
+      "math",
+      "pathlib",
+      "shutil",
+      "sys",
+      "uuid"
+    ],
+    "pe_lbo/verification.py": [
+      "datetime",
+      "decimal"
+    ],
+    "pe_lbo/__init__.py": [],
+    "pe_lbo/__main__.py": [],
+    "tests/test_public.py": [
+      "copy",
+      "decimal",
+      "hashlib",
+      "json",
+      "pathlib",
+      "pe_lbo",
+      "sys",
+      "tempfile",
+      "unittest"
+    ],
+    "tests/__init__.py": []
+  },
+  "third_party_runtime_dependencies": [],
+  "existing_license_or_copyright_notices_found": [],
+  "license_recommendation": "MIT_PENDING_OWNER_APPROVAL",
+  "license_applied": false,
+  "permissions_pending": [
+    "copyright holder and attribution",
+    "redistribution authority",
+    "license approval",
+    "actual upload authorization"
+  ],
+  "files_scanned": [
+    {
+      "file": ".gitignore",
+      "local_only": false,
+      "content_and_metadata": "PASS"
+    },
+    {
+      "file": "AGENTS.md",
+      "local_only": false,
+      "content_and_metadata": "PASS"
+    },
+    {
+      "file": "Dependencies.md",
+      "local_only": false,
+      "content_and_metadata": "PASS"
+    },
+    {
+      "file": "Extraction_Manifest.json",
+      "local_only": false,
+      "content_and_metadata": "PASS"
+    },
+    {
+      "file": "Final_Public_Release_Review.md",
+      "local_only": false,
+      "content_and_metadata": "PASS"
+    },
+    {
+      "file": "Numerical_Parity_Report.md",
+      "local_only": false,
+      "content_and_metadata": "PASS"
+    },
+    {
+      "file": "Public_Architecture.md",
+      "local_only": false,
+      "content_and_metadata": "PASS"
+    },
+    {
+      "file": "Public_Release_Checklist.md",
+      "local_only": false,
+      "content_and_metadata": "PASS"
+    },
+    {
+      "file": "README.md",
+      "local_only": false,
+      "content_and_metadata": "PASS"
+    },
+    {
+      "file": "Reproduction_Test_Report.md",
+      "local_only": false,
+      "content_and_metadata": "PASS"
+    },
+    {
+      "file": "requirements.txt",
+      "local_only": false,
+      "content_and_metadata": "PASS"
+    },
+    {
+      "file": "RIGHTS_REVIEW.md",
+      "local_only": false,
+      "content_and_metadata": "PASS"
+    },
+    {
+      "file": "ROUTER.md",
+      "local_only": false,
+      "content_and_metadata": "PASS"
+    },
+    {
+      "file": "Sanitization_Audit.md",
+      "local_only": false,
+      "content_and_metadata": "PASS"
+    },
+    {
+      "file": "audits/content_review.json",
+      "local_only": false,
+      "content_and_metadata": "PASS"
+    },
+    {
+      "file": "audits/export_manifest.json",
+      "local_only": false,
+      "content_and_metadata": "PASS"
+    },
+    {
+      "file": "audits/five_year_validation.json",
+      "local_only": false,
+      "content_and_metadata": "PASS"
+    },
+    {
+      "file": "audits/presentation_polish_validation.json",
+      "local_only": false,
+      "content_and_metadata": "PASS"
+    },
+    {
+      "file": "audits/preservation_summary.json",
+      "local_only": false,
+      "content_and_metadata": "PASS"
+    },
+    {
+      "file": "audits/reproduction_evidence.json",
+      "local_only": false,
+      "content_and_metadata": "PASS"
+    },
+    {
+      "file": "audits/three_year_validation.json",
+      "local_only": false,
+      "content_and_metadata": "PASS"
+    },
+    {
+      "file": "examples/five_year.json",
+      "local_only": false,
+      "content_and_metadata": "PASS"
+    },
+    {
+      "file": "examples/three_year.json",
+      "local_only": false,
+      "content_and_metadata": "PASS"
+    },
+    {
+      "file": "pe_lbo/core.py",
+      "local_only": false,
+      "content_and_metadata": "PASS"
+    },
+    {
+      "file": "pe_lbo/runner.py",
+      "local_only": false,
+      "content_and_metadata": "PASS"
+    },
+    {
+      "file": "pe_lbo/verification.py",
+      "local_only": false,
+      "content_and_metadata": "PASS"
+    },
+    {
+      "file": "pe_lbo/__init__.py",
+      "local_only": false,
+      "content_and_metadata": "PASS"
+    },
+    {
+      "file": "pe_lbo/__main__.py",
+      "local_only": false,
+      "content_and_metadata": "PASS"
+    },
+    {
+      "file": "tests/build_evidence.json",
+      "local_only": false,
+      "content_and_metadata": "PASS"
+    },
+    {
+      "file": "tests/expectation_freeze.json",
+      "local_only": false,
+      "content_and_metadata": "PASS"
+    },
+    {
+      "file": "tests/expected_results.json",
+      "local_only": false,
+      "content_and_metadata": "PASS"
+    },
+    {
+      "file": "tests/Independent_Derivation.md",
+      "local_only": false,
+      "content_and_metadata": "PASS"
+    },
+    {
+      "file": "tests/parity_evidence.json",
+      "local_only": false,
+      "content_and_metadata": "PASS"
+    },
+    {
+      "file": "tests/test_public.py",
+      "local_only": false,
+      "content_and_metadata": "PASS"
+    },
+    {
+      "file": "tests/__init__.py",
+      "local_only": false,
+      "content_and_metadata": "PASS"
+    },
+    {
+      "file": "audits/.local/initial-scan-clarification.json",
+      "local_only": true,
+      "content_and_metadata": "PASS"
+    },
+    {
+      "file": "audits/.local/before-final-review-20261207-190716-420598/.gitignore",
+      "local_only": true,
+      "content_and_metadata": "PASS"
+    },
+    {
+      "file": "audits/.local/before-final-review-20261207-190716-420598/AGENTS.md",
+      "local_only": true,
+      "content_and_metadata": "PASS"
+    },
+    {
+      "file": "audits/.local/before-final-review-20261207-190716-420598/Dependencies.md",
+      "local_only": true,
+      "content_and_metadata": "PASS"
+    },
+    {
+      "file": "audits/.local/before-final-review-20261207-190716-420598/Extraction_Manifest.json",
+      "local_only": true,
+      "content_and_metadata": "PASS"
+    },
+    {
+      "file": "audits/.local/before-final-review-20261207-190716-420598/Numerical_Parity_Report.md",
+      "local_only": true,
+      "content_and_metadata": "PASS"
+    },
+    {
+      "file": "audits/.local/before-final-review-20261207-190716-420598/Public_Architecture.md",
+      "local_only": true,
+      "content_and_metadata": "PASS"
+    },
+    {
+      "file": "audits/.local/before-final-review-20261207-190716-420598/Public_Release_Checklist.md",
+      "local_only": true,
+      "content_and_metadata": "PASS"
+    },
+    {
+      "file": "audits/.local/before-final-review-20261207-190716-420598/README.md",
+      "local_only": true,
+      "content_and_metadata": "PASS"
+    },
+    {
+      "file": "audits/.local/before-final-review-20261207-190716-420598/Reproduction_Test_Report.md",
+      "local_only": true,
+      "content_and_metadata": "PASS"
+    },
+    {
+      "file": "audits/.local/before-final-review-20261207-190716-420598/requirements.txt",
+      "local_only": true,
+      "content_and_metadata": "PASS"
+    },
+    {
+      "file": "audits/.local/before-final-review-20261207-190716-420598/RIGHTS_REVIEW.md",
+      "local_only": true,
+      "content_and_metadata": "PASS"
+    },
+    {
+      "file": "audits/.local/before-final-review-20261207-190716-420598/ROUTER.md",
+      "local_only": true,
+      "content_and_metadata": "PASS"
+    },
+    {
+      "file": "audits/.local/before-final-review-20261207-190716-420598/Sanitization_Audit.md",
+      "local_only": true,
+      "content_and_metadata": "PASS"
+    },
+    {
+      "file": "audits/.local/before-final-review-20261207-190716-420598/audits/content_review.json",
+      "local_only": true,
+      "content_and_metadata": "PASS"
+    },
+    {
+      "file": "audits/.local/before-final-review-20261207-190716-420598/audits/export_manifest.json",
+      "local_only": true,
+      "content_and_metadata": "PASS"
+    },
+    {
+      "file": "audits/.local/before-final-review-20261207-190716-420598/audits/five_year_validation.json",
+      "local_only": true,
+      "content_and_metadata": "PASS"
+    },
+    {
+      "file": "audits/.local/before-final-review-20261207-190716-420598/audits/presentation_polish_validation.json",
+      "local_only": true,
+      "content_and_metadata": "PASS"
+    },
+    {
+      "file": "audits/.local/before-final-review-20261207-190716-420598/audits/preservation_summary.json",
+      "local_only": true,
+      "content_and_metadata": "PASS"
+    },
+    {
+      "file": "audits/.local/before-final-review-20261207-190716-420598/audits/reproduction_evidence.json",
+      "local_only": true,
+      "content_and_metadata": "PASS"
+    },
+    {
+      "file": "audits/.local/before-final-review-20261207-190716-420598/audits/three_year_validation.json",
+      "local_only": true,
+      "content_and_metadata": "PASS"
+    },
+    {
+      "file": "audits/.local/before-final-review-20261207-190716-420598/examples/five_year.json",
+      "local_only": true,
+      "content_and_metadata": "PASS"
+    },
+    {
+      "file": "audits/.local/before-final-review-20261207-190716-420598/examples/three_year.json",
+      "local_only": true,
+      "content_and_metadata": "PASS"
+    },
+    {
+      "file": "audits/.local/before-final-review-20261207-190716-420598/pe_lbo/core.py",
+      "local_only": true,
+      "content_and_metadata": "PASS"
+    },
+    {
+      "file": "audits/.local/before-final-review-20261207-190716-420598/pe_lbo/runner.py",
+      "local_only": true,
+      "content_and_metadata": "PASS"
+    },
+    {
+      "file": "audits/.local/before-final-review-20261207-190716-420598/pe_lbo/verification.py",
+      "local_only": true,
+      "content_and_metadata": "PASS"
+    },
+    {
+      "file": "audits/.local/before-final-review-20261207-190716-420598/pe_lbo/__init__.py",
+      "local_only": true,
+      "content_and_metadata": "PASS"
+    },
+    {
+      "file": "audits/.local/before-final-review-20261207-190716-420598/pe_lbo/__main__.py",
+      "local_only": true,
+      "content_and_metadata": "PASS"
+    },
+    {
+      "file": "audits/.local/before-final-review-20261207-190716-420598/tests/build_evidence.json",
+      "local_only": true,
+      "content_and_metadata": "PASS"
+    },
+    {
+      "file": "audits/.local/before-final-review-20261207-190716-420598/tests/expectation_freeze.json",
+      "local_only": true,
+      "content_and_metadata": "PASS"
+    },
+    {
+      "file": "audits/.local/before-final-review-20261207-190716-420598/tests/expected_results.json",
+      "local_only": true,
+      "content_and_metadata": "PASS"
+    },
+    {
+      "file": "audits/.local/before-final-review-20261207-190716-420598/tests/Independent_Derivation.md",
+      "local_only": true,
+      "content_and_metadata": "PASS"
+    },
+    {
+      "file": "audits/.local/before-final-review-20261207-190716-420598/tests/parity_evidence.json",
+      "local_only": true,
+      "content_and_metadata": "PASS"
+    },
+    {
+      "file": "audits/.local/before-final-review-20261207-190716-420598/tests/test_public.py",
+      "local_only": true,
+      "content_and_metadata": "PASS"
+    },
+    {
+      "file": "audits/.local/before-final-review-20261207-190716-420598/tests/__init__.py",
+      "local_only": true,
+      "content_and_metadata": "PASS"
+    },
+    {
+      "file": "audits/.local/before-final-review-20261207-190716-420598/.claude/skills/operating-model/SKILL.md",
+      "local_only": true,
+      "content_and_metadata": "PASS"
+    },
+    {
+      "file": ".claude/skills/operating-model/SKILL.md",
+      "local_only": false,
+      "content_and_metadata": "PASS"
+    }
+  ],
+  "scan_findings": [],
+  "document_links": [
+    {
+      "document": "README.md",
+      "target": "RIGHTS_REVIEW.md",
+      "status": "PASS"
+    },
+    {
+      "document": "README.md",
+      "target": "Dependencies.md",
+      "status": "PASS"
+    },
+    {
+      "document": "README.md",
+      "target": "tests/Independent_Derivation.md",
+      "status": "PASS"
+    },
+    {
+      "document": "README.md",
+      "target": "tests/expected_results.json",
+      "status": "PASS"
+    },
+    {
+      "document": "README.md",
+      "target": "Public_Architecture.md",
+      "status": "PASS"
+    },
+    {
+      "document": "README.md",
+      "target": "Numerical_Parity_Report.md",
+      "status": "PASS"
+    },
+    {
+      "document": "README.md",
+      "target": "Reproduction_Test_Report.md",
+      "status": "PASS"
+    },
+    {
+      "document": "README.md",
+      "target": "Sanitization_Audit.md",
+      "status": "PASS"
+    },
+    {
+      "document": "README.md",
+      "target": "Public_Release_Checklist.md",
+      "status": "PASS"
+    }
+  ],
+  "scanner_correction": "Initial drive-letter pattern misclassified an HTTPS license-source link; token-boundary check corrected and revalidated without changing financial code or gates",
+  "scan_limitations": "Structural/content inspection and targeted patterns do not prove title or universal secret absence",
+  "private_parent_access": "No project files outside public export accessed",
+  "git_initialized": false,
+  "published": false
+}

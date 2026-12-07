@@ -1,0 +1,2 @@
+# No third-party packages are required for the public annual core, CLI or tests.
+# Python 3.10+ is required by syntax/APIs; only the recorded interpreter has been tested.

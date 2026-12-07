@@ -1,0 +1,104 @@
+{
+  "status": "PASS",
+  "synthetic_cases": [
+    {
+      "case": "three_year",
+      "exact_model_and_verifier_parity": true,
+      "status": "PASS"
+    },
+    {
+      "case": "five_year",
+      "exact_model_and_verifier_parity": true,
+      "status": "PASS"
+    },
+    {
+      "case": "before_exit_blocked",
+      "exact_model_and_verifier_parity": true,
+      "status": "BLOCKED"
+    },
+    {
+      "case": "before_exit_funded",
+      "exact_model_and_verifier_parity": true,
+      "status": "PASS"
+    },
+    {
+      "case": "funding_gap",
+      "exact_model_and_verifier_parity": true,
+      "status": "BLOCKED"
+    },
+    {
+      "case": "missing_financing",
+      "exact_model_and_verifier_parity": true,
+      "status": "BLOCKED"
+    },
+    {
+      "case": "missing_ownership",
+      "exact_model_and_verifier_parity": true,
+      "status": "BLOCKED"
+    },
+    {
+      "case": "missing_exit",
+      "exact_model_and_verifier_parity": true,
+      "status": "BLOCKED"
+    },
+    {
+      "case": "earlier_maturity",
+      "exact_model_and_verifier_parity": true,
+      "status": "BLOCKED"
+    },
+    {
+      "case": "unresolved_timing",
+      "exact_model_and_verifier_parity": true,
+      "status": "BLOCKED"
+    },
+    {
+      "case": "insufficient_sale",
+      "exact_model_and_verifier_parity": true,
+      "status": "BLOCKED"
+    },
+    {
+      "case": "negative_pool",
+      "exact_model_and_verifier_parity": true,
+      "status": "BLOCKED"
+    },
+    {
+      "case": "no_eligible",
+      "exact_model_and_verifier_parity": true,
+      "status": "BLOCKED"
+    },
+    {
+      "case": "invalid_number",
+      "exact_model_and_verifier_parity": true,
+      "status": "REJECTED_INVALID_INPUT"
+    },
+    {
+      "case": "invalid_ID",
+      "exact_model_and_verifier_parity": true,
+      "status": "REJECTED_INVALID_INPUT"
+    }
+  ],
+  "corrupted_outputs": [
+    {
+      "field": "returns.irr",
+      "status": "FAIL_EXPECTED",
+      "exact_verifier_parity": true
+    },
+    {
+      "field": "terminal_settlement.debt_paid_at_closing",
+      "status": "FAIL_EXPECTED",
+      "exact_verifier_parity": true
+    },
+    {
+      "field": "sources_uses.uses",
+      "status": "FAIL_EXPECTED",
+      "exact_verifier_parity": true
+    }
+  ],
+  "core_function_text_verbatim": true,
+  "verifier_only_import_rebase": true,
+  "source_module_labels": [
+    "annual calculator",
+    "annual verifier"
+  ],
+  "company_source_inputs_used": false
+}
