@@ -6,16 +6,16 @@
     "AGENTS.md": "b51b7b488bb23431a0a5c3ad6b814cca93af99419612b04eb7c6e7939c90dd6a",
     "Dependencies.md": "1ad85a6432f6f18570c14fd69d868cd626369f66b8d03861dee5aa1a5630d495",
     "Extraction_Manifest.json": "687bf00b71179b71aaff4f5f431e992a24cfa9acc9aabe94404dbdb1bfd6e8bf",
-    "Final_Public_Release_Review.md": "5346b87e0a7e24a450e3128801484b579ce34203cdcdc182fde351c98bfbc3c1",
+    "Final_Public_Release_Review.md": "fa4ac95b21ce9c638d25646f5dafc533e4d25743c625ad3c58362919b8d7a464",
     "LICENSE": "c4b03f04d2395c6ba9a8c467f081b73d53e01c6985d92f6ec57e4c3b3b7c6fae",
     "Numerical_Parity_Report.md": "19d9c9621c94aeb8d44e2b93f32bf000f4a7af8db33fe3d8f0d4f9fc5c6d1ebd",
     "Public_Architecture.md": "9693f36955a87d41b88078d512392812bfcf8d95c0da2c4b12a7bf2ac9120767",
-    "Public_Release_Checklist.md": "79b79479dc8831330c580a112aad35987dc9ace6480ff56f981dd7ca2f33a6ba",
-    "README.md": "d9f68639007ffd6635461095acfc7f72f549aa8855724b0a8ddbfe9202139a1b",
-    "RIGHTS_REVIEW.md": "1efce6d89b9f1d910a7e77fa92c685a6849b4fcd931b0b11769dd46332be9730",
+    "Public_Release_Checklist.md": "aa00c57d00ea78b81f4178c5d9844848ed2faa857631ae0024e18be0dbaa03d4",
+    "README.md": "2a0de07636e0a03291400275d5fd47c7b941d3f92ed128996dd581ee72252dd0",
+    "RIGHTS_REVIEW.md": "56953426d88476dd6e43a4012e15dbac9d9d570e96923d24ced2150f9dc3b8a8",
     "ROUTER.md": "0b77aa8bb0b560448e0856914194af345f075154a1f356316205975c39282b65",
     "Reproduction_Test_Report.md": "84d45a04b7d619b4aa958177f2e027b7eadd96898c60ac8965e6ec95646f05a8",
-    "Sanitization_Audit.md": "84c0f5018c2227b7e5e99ea5185ab68f97f0054b93ddb872e9e15cacbaa1570f",
+    "Sanitization_Audit.md": "7e9348dc4b829bbe7eef1d646a8a63685dfa2751c3f22d80f204d95652ceb8ac",
     "UPLOAD_FILES.txt": "2192798c081da82d4a3a7637c48744458c034dd6100ba5201ad3403542598697",
     "audits/content_review.json": "f89816e4500e5560a3ee3d28d66c41d6dc15951145b671a2777064bfc9a432eb",
     "audits/final_release_review.json": "8d80dd5141f9a54beb737f5ed803e0c1d93d718ca64acf0fd5c826503701645d",
@@ -52,6 +52,8 @@
     "caches",
     "virtual environments"
   ],
-  "github_repository_created": false,
-  "published": false
+  "github_repository_created": true,
+  "uploaded_to_github": true,
+  "repository_visibility": "public",
+  "publicly_published": true
 }

@@ -10,4 +10,4 @@ Verified recoverable backups remain under ignored audits/.local/ and are not rel
 
 Current results are in audits/publication_readiness.json. All financial code, examples, tests and expectations retain their pre-finalization hashes. Earlier audit snapshots and pending-license statements remain historical evidence; the owner-confirmed MIT grant in LICENSE and RIGHTS_REVIEW.md is current.
 
-Finite audit/testing cannot guarantee universal correctness or eliminate every unknown rights/security risk. No known confidentiality or permission blocker remains for the reviewed allowlist. No GitHub repository has been created or pushed, and no publication has occurred. Future repository operations require separate approval.
+Finite audit/testing cannot guarantee universal correctness or eliminate every unknown rights/security risk. No known confidentiality or permission blocker remains for the reviewed allowlist. The approved 40-file release is published on the existing main branch with owner-authorized PUBLIC visibility. Historical audit records retain their original pre-upload statuses and are not statements of current repository state.

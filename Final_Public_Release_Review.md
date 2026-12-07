@@ -2,7 +2,7 @@
 
 ## Decision: READY
 
-The sanitized annual LBO release is licensed under MIT with the owner-confirmed notice **Copyright (c) 2026 Garrett Gui**. No ownership or license-selection blocker remains for the approved export. No repository has been created, pushed or published; actual GitHub operations require separate authorization.
+The sanitized annual LBO release is licensed under MIT with the owner-confirmed notice **Copyright (c) 2026 Garrett Gui**. No ownership or license-selection blocker remains for the approved export. The approved 40-file release is published on the existing main branch with owner-authorized PUBLIC visibility.
 
 ## Validation
 
@@ -12,8 +12,8 @@ Complete content/metadata scanning and structured source/import review identify 
 
 ## Evidence and handoff
 
-audits/publication_readiness.json records current authorization, test commands/logs, example results, protected hashes, scan results and changes. audits/export_manifest.json verifies the exact release files. Earlier parity, reproduction and pending-rights records remain historical evidence; the current license and RIGHTS_REVIEW.md supersede earlier pending statements.
+audits/publication_readiness.json preserves pre-upload authorization, test commands/logs, example results, protected hashes, scan results and changes. audits/export_manifest.json verifies the exact release files. Earlier parity, reproduction and pending-rights records remain historical evidence; the current license and RIGHTS_REVIEW.md supersede earlier pending statements.
 
-Use UPLOAD_FILES.txt as the upload allowlist. Do not upload the entire folder indiscriminately because ignored local backups remain available for recovery. Separate approval is required before creating a repository or pushing files.
+Use UPLOAD_FILES.txt as the upload allowlist. Do not upload the entire folder indiscriminately because ignored local backups remain available for recovery. Further changes require authorization within their stated scope; preserve the existing owner-authorized PUBLIC visibility.
 
 Annual validation does not establish full underwriting, quarterly liquidity, legal compliance or IC readiness. The public implementation does not perform autonomous orchestration, document extraction or investment memo generation.

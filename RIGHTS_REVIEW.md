@@ -16,4 +16,4 @@ Standard MIT wording was checked against the [published MIT text](https://choose
 
 ## Publication boundary
 
-License and ownership approval are complete for this release. No known permission blocker remains within the reviewed export. The owner has explicitly withheld permission to create or push the GitHub repository at this stage; those operations require a separate instruction. No repository creation, remote operation or publication has occurred.
+License and ownership approval are complete for this release. No known permission blocker remains within the reviewed export. The owner authorized upload and public visibility for the existing GitHub repository. The sanitized annual LBO release is published on its main branch. Repository updates remain limited to their explicitly authorized scope.
